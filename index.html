@@ -1,93 +1,92 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="STUDY KEDAR — curated 3D directory of educational institutes and study portals.">
-  <title>STUDY KEDAR — 3D All-In-One Portal</title>
+  <meta name="description" content="STUDY KEDAR — Curated directory of educational institutes and study portals.">
+  <title>STUDY KEDAR — Trusted Learning Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
-    /* STUDY KEDAR — 3D Glassmorphic Design System. Themes via <html data-theme="dark|light">. */
+    /* =====================================================================
+       STUDY KEDAR — PW-Inspired Clean Bright & Dark Theme
+       ===================================================================== */
     :root {
-      --bg: #040711;
-      --surface: #0a1020;
-      --card: rgba(15, 23, 42, 0.72);
-      --card-solid: #0f172a;
-      --card-2: rgba(24, 36, 66, 0.78);
-      --border: rgba(148, 163, 184, 0.18);
-      --border-hi: rgba(56, 189, 248, 0.42);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --primary: #38bdf8;
-      --primary-2: #818cf8;
-      --accent: #c084fc;
-      --primary-ink: #03111c;
-      --danger: #f43f5e;
+      --bg: #ffffff;
+      --bg-soft: #f8f9fc;
+      --surface: #ffffff;
+      --card: #ffffff;
+      --card-2: #f3f5fa;
+      --border: #e5e7eb;
+      --border-hi: #5A4BDA;
+      --text: #1b2124;
+      --muted: #5b636a;
+      --primary: #5A4BDA;
+      --primary-hover: #4838c7;
+      --primary-soft: #eeecfb;
+      --primary-ink: #ffffff;
+      --accent-gold: #e5a93c;
+      --btn-dark: #1b2124;
+      --btn-dark-ink: #ffffff;
+      --danger: #e11d48;
       --ok: #10b981;
-      --warn: #f59e0b;
+      --warn: #d97706;
 
-      --radius: 18px;
-      --radius-sm: 12px;
-      --grad: linear-gradient(135deg, #38bdf8 0%, #818cf8 55%, #c084fc 100%);
-      --grad-soft: linear-gradient(135deg, rgba(56,189,248,.16), rgba(129,140,248,.14));
-      --bg-glow:
-        radial-gradient(1100px 600px at 10% -10%, rgba(99, 102, 241, 0.24), transparent 60%),
-        radial-gradient(900px 520px at 95% 5%, rgba(56, 189, 248, 0.16), transparent 55%),
-        radial-gradient(800px 500px at 50% 105%, rgba(192, 132, 252, 0.12), transparent 60%);
+      /* Pastel stat cards matching Screenshot 1 */
+      --pastel-1: #fdf3e3;
+      --pastel-1-border: #f7e1be;
+      --pastel-2: #fcecec;
+      --pastel-2-border: #f8d4d4;
+      --pastel-3: #e3f7fc;
+      --pastel-3-border: #c5ecf6;
+      --pastel-4: #efe9fc;
+      --pastel-4-border: #dcd0fa;
 
-      --shadow-3d:
-        0 20px 45px -12px rgba(0, 0, 0, 0.65),
-        0 4px 12px rgba(0, 0, 0, 0.35),
-        inset 0 1px 0 rgba(255, 255, 255, 0.14),
-        inset 0 -1px 0 rgba(0, 0, 0, 0.35);
-      --shadow-3d-hover:
-        0 30px 60px -15px rgba(2, 6, 23, 0.8),
-        0 0 28px rgba(56, 189, 248, 0.18),
-        inset 0 1px 0 rgba(255, 255, 255, 0.24);
-      --btn-3d:
-        0 4px 0 #0284c7,
-        0 10px 20px -4px rgba(56, 189, 248, 0.45),
-        inset 0 1px 0 rgba(255, 255, 255, 0.45);
-      --btn-ghost-3d:
-        0 3px 0 rgba(0, 0, 0, 0.35),
-        0 6px 14px rgba(0, 0, 0, 0.25),
-        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      --modal-footer-bg: #f3f5fc;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.08);
+      --shadow-modal: 0 24px 60px rgba(15, 23, 42, 0.22);
 
-      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", "Mangal", sans-serif;
-      color-scheme: dark;
+      --radius: 14px;
+      --radius-sm: 8px;
+      font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      color-scheme: light;
     }
 
-    :root[data-theme="light"] {
-      --bg: #eef2f9;
-      --surface: #ffffff;
-      --card: rgba(255, 255, 255, 0.78);
-      --card-solid: #ffffff;
-      --card-2: rgba(241, 245, 249, 0.9);
-      --border: rgba(15, 23, 42, 0.11);
-      --border-hi: rgba(56, 189, 248, 0.55);
-      --text: #0f172a;
-      --muted: #475569;
-      --bg-glow:
-        radial-gradient(1000px 560px at 8% -10%, rgba(99, 102, 241, 0.13), transparent 60%),
-        radial-gradient(850px 480px at 95% 0%, rgba(56, 189, 248, 0.14), transparent 55%);
-      --shadow-3d:
-        0 18px 38px -12px rgba(15, 23, 42, 0.14),
-        0 4px 10px rgba(15, 23, 42, 0.06),
-        inset 0 1px 0 rgba(255, 255, 255, 0.95),
-        inset 0 -2px 0 rgba(15, 23, 42, 0.04);
-      --shadow-3d-hover:
-        0 26px 52px -14px rgba(15, 23, 42, 0.2),
-        0 0 24px rgba(56, 189, 248, 0.2),
-        inset 0 1px 0 rgba(255, 255, 255, 1);
-      --btn-3d:
-        0 4px 0 #0369a1,
-        0 10px 20px -4px rgba(14, 165, 233, 0.35),
-        inset 0 1px 0 rgba(255, 255, 255, 0.6);
-      --btn-ghost-3d:
-        0 3px 0 rgba(15, 23, 42, 0.12),
-        0 4px 10px rgba(15, 23, 42, 0.06),
-        inset 0 1px 0 rgba(255, 255, 255, 0.9);
-      color-scheme: light;
+    :root[data-theme="dark"] {
+      --bg: #0b0e14;
+      --bg-soft: #111622;
+      --surface: #141a26;
+      --card: #171e2c;
+      --card-2: #1f2738;
+      --border: #283247;
+      --border-hi: #7c6ff2;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #6c5ce7;
+      --primary-hover: #5A4BDA;
+      --primary-soft: rgba(108, 92, 231, 0.16);
+      --primary-ink: #ffffff;
+      --accent-gold: #f59e0b;
+      --btn-dark: #f1f5f9;
+      --btn-dark-ink: #0f172a;
+
+      --pastel-1: rgba(245, 158, 11, 0.12);
+      --pastel-1-border: rgba(245, 158, 11, 0.26);
+      --pastel-2: rgba(244, 63, 94, 0.12);
+      --pastel-2-border: rgba(244, 63, 94, 0.26);
+      --pastel-3: rgba(6, 182, 212, 0.12);
+      --pastel-3-border: rgba(6, 182, 212, 0.26);
+      --pastel-4: rgba(139, 92, 246, 0.14);
+      --pastel-4-border: rgba(139, 92, 246, 0.28);
+
+      --modal-footer-bg: #1e2536;
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.4);
+      --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.65);
+      color-scheme: dark;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -97,187 +96,236 @@
     body {
       margin: 0;
       min-height: 100vh;
-      background: var(--bg-glow), var(--bg);
+      background: var(--bg);
       color: var(--text);
       line-height: 1.55;
-      font-size: 16px;
+      font-size: 15px;
       overflow-x: hidden;
-      perspective: 1400px;
+      transition: background-color .2s ease, color .2s ease;
     }
 
-    #bg3dCanvas {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 0;
-      pointer-events: none;
-    }
-
-    .compat-banner, .site-header, .sk-page-container, .toast-stack {
-      position: relative;
-      z-index: 1;
-    }
-
-    h1, h2, h3 { line-height: 1.2; margin: 0 0 .5rem; letter-spacing: -0.015em; }
-    h1 { font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 800; }
-    h2 { font-size: 1.18rem; font-weight: 700; }
+    h1, h2, h3 { line-height: 1.25; margin: 0 0 .5rem; letter-spacing: -0.02em; }
+    h1 { font-size: clamp(1.65rem, 3.4vw, 2.35rem); font-weight: 800; }
+    h2 { font-size: 1.22rem; font-weight: 700; }
     h3 { font-size: 1rem; font-weight: 700; }
     p { margin: 0 0 .75rem; }
     a { color: var(--primary); }
     .muted { color: var(--muted); }
-    .small { font-size: .85rem; }
-    .error { color: var(--danger); font-size: .9rem; margin: .5rem 0 0; font-weight: 500; }
+    .small { font-size: .84rem; }
+    .error { color: var(--danger); font-size: .88rem; margin: .5rem 0 0; font-weight: 600; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-    :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
-
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+    :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 
     /* ---------- Layout ---------- */
-    .container { width: 100%; max-width: 1220px; margin: 0 auto; padding: 0 clamp(14px, 3vw, 26px); }
-    .page { padding: 24px 0 60px; animation: pageFadeIn .35s cubic-bezier(.2,.8,.2,1); }
-    @keyframes pageFadeIn {
-      from { opacity: 0; transform: translateY(10px) scale(.99); }
-      to { opacity: 1; transform: none; }
-    }
+    .container { width: 100%; max-width: 1220px; margin: 0 auto; padding: 0 clamp(14px, 3vw, 24px); }
+    .page { padding: 28px 0 64px; animation: fadeIn .25s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
     .grid { display: grid; gap: 18px; }
-    .grid-cards { grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); perspective: 1200px; }
+    .grid-cards { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
     .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .grid-stats { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); perspective: 1000px; }
+    .grid-stats { grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); }
     .row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .between { justify-content: space-between; }
     .stack > * + * { margin-top: 14px; }
 
     .card {
-      position: relative;
       background: var(--card);
-      backdrop-filter: blur(18px) saturate(140%);
-      -webkit-backdrop-filter: blur(18px) saturate(140%);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: clamp(18px, 2.5vw, 24px);
-      box-shadow: var(--shadow-3d);
+      box-shadow: var(--shadow-sm);
       min-width: 0;
-      transform-style: preserve-3d;
-      transition: transform .28s cubic-bezier(.2,.8,.2,1), box-shadow .28s ease, border-color .28s ease;
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
     }
-
-    .tilt-3d {
-      --rx: 0deg;
-      --ry: 0deg;
-      --mx: 50%;
-      --my: 50%;
-      transform: rotateX(var(--rx)) rotateY(var(--ry));
-      will-change: transform;
-    }
-    .tilt-3d::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      pointer-events: none;
-      background: radial-gradient(380px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.13), transparent 55%);
-      opacity: 0;
-      transition: opacity .25s ease;
-      z-index: 2;
-    }
-    .tilt-3d:hover::after { opacity: 1; }
-
     .card-tight { padding: 14px 16px; }
     .section-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-    .centered { display: grid; place-items: center; min-height: calc(100vh - 96px); padding: 24px; perspective: 1200px; }
-    .narrow { max-width: 460px; width: 100%; }
+    .centered { display: grid; place-items: center; min-height: calc(100vh - 100px); padding: 24px; }
+    .narrow { max-width: 440px; width: 100%; }
 
-    /* ---------- Header ---------- */
+    /* ---------- Header (PW Clean Nav) ---------- */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: color-mix(in srgb, var(--surface) 74%, transparent);
-      backdrop-filter: blur(20px) saturate(160%);
-      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      background: var(--surface);
       border-bottom: 1px solid var(--border);
-      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18), inset 0 -1px 0 rgba(255, 255, 255, 0.06);
     }
-    .site-header .container { display: flex; align-items: center; gap: 12px; min-height: 66px; }
+    .site-header::after {
+      content: "";
+      display: block;
+      height: 3px;
+      width: 30%;
+      background: var(--accent-gold);
+    }
+    .site-header .container {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 68px;
+    }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
       font-weight: 800;
       color: var(--text);
       text-decoration: none;
-      letter-spacing: .4px;
-      min-width: 0;
-      cursor: pointer;
+      letter-spacing: -0.01em;
+      flex: none;
     }
-    .brand span[data-site-name] {
-      background: var(--grad);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      filter: drop-shadow(0 2px 6px rgba(56,189,248,.22));
-    }
-
-    .logo {
+    .logo-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #111418;
+      color: #ffffff;
       display: inline-grid;
       place-items: center;
-      width: 38px;
-      height: 38px;
-      border-radius: 12px;
-      font-weight: 900;
-      color: var(--primary-ink);
-      background: var(--grad);
+      font-weight: 800;
+      font-size: .95rem;
+      letter-spacing: -0.5px;
       flex: none;
+      border: 2px solid var(--border);
       overflow: hidden;
-      box-shadow: 0 4px 0 #0284c7, 0 8px 18px rgba(56, 189, 248, 0.4), inset 0 1px 1px rgba(255,255,255,.55);
-      transition: transform .25s cubic-bezier(.2,.8,.2,1);
     }
-    .brand:hover .logo { transform: rotateY(15deg) rotateX(10deg) scale(1.06); }
-    .logo img { width: 100%; height: 100%; object-fit: cover; }
+    :root[data-theme="dark"] .logo-circle {
+      background: #ffffff;
+      color: #111418;
+    }
+    .logo-circle img { width: 100%; height: 100%; object-fit: cover; }
+    .brand-name { font-size: 1.05rem; font-weight: 800; white-space: nowrap; }
 
-    .nav-links { display: flex; align-items: center; gap: 6px; margin-left: auto; }
-    .nav-links a, .nav-links button.linkish {
+    /* Outlined purple pill like "All Courses v" */
+    .all-courses-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--primary);
+      background: transparent;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: .9rem;
+      text-decoration: none;
+      cursor: pointer;
+      min-height: 40px;
+      box-shadow: none;
+      white-space: nowrap;
+    }
+    .all-courses-btn:hover {
+      background: var(--primary-soft);
+      transform: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1;
+      min-width: 0;
+    }
+    .nav-main-group {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .nav-right-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+
+    .nav-links a.nav-item, .nav-links button.nav-item {
       color: var(--text);
       text-decoration: none;
       padding: 8px 12px;
-      border-radius: 10px;
+      border-radius: var(--radius-sm);
       font-size: .92rem;
       font-weight: 600;
-      background: none;
+      background: transparent;
       border: 1px solid transparent;
       cursor: pointer;
-      font: inherit;
-      transition: all .2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      box-shadow: none;
+      white-space: nowrap;
+      transition: background .15s ease, color .15s ease;
     }
-    .nav-links a:hover, .nav-links button.linkish:hover {
+    .nav-links a.nav-item:hover, .nav-links button.nav-item:hover {
       background: var(--card-2);
-      border-color: var(--border);
-      transform: translateY(-1px);
-    }
-    .nav-links a.active-nav {
-      background: var(--grad-soft);
-      border-color: var(--border-hi);
       color: var(--primary);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.15), 0 4px 12px rgba(56,189,248,.14);
     }
+    .nav-links a.nav-item.active-nav {
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    /* Social Buttons in Nav (& YouTube) */
+    .social-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      font-size: .88rem;
+      font-weight: 700;
+      text-decoration: none;
+      min-height: 38px;
+      white-space: nowrap;
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .social-nav-btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+    .social-nav-btn.tg {
+      background: rgba(34, 158, 217, 0.12);
+      color: #0088cc;
+      border: 1px solid rgba(34, 158, 217, 0.3);
+    }
+    :root[data-theme="dark"] .social-nav-btn.tg { color: #38bdf8; }
+    .social-nav-btn.yt {
+      background: rgba(239, 68, 68, 0.1);
+      color: #dc2626;
+      border: 1px solid rgba(239, 68, 68, 0.28);
+    }
+    :root[data-theme="dark"] .social-nav-btn.yt { color: #f87171; }
+
+    /* Rightmost Dark Key Button matching "Login/Register" */
+    .header-cta-dark {
+      background: var(--btn-dark);
+      color: var(--btn-dark-ink);
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 9px 18px;
+      font-weight: 700;
+      font-size: .9rem;
+      min-height: 40px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      box-shadow: none;
+      transition: opacity .15s ease, transform .15s ease;
+    }
+    .header-cta-dark:hover { opacity: .9; transform: translateY(-1px); }
+
     .nav-menu-btn { display: none; margin-left: auto; }
 
-    /* ---------- Buttons & Forms ---------- */
+    /* ---------- Buttons & Inputs ---------- */
     button, .btn {
       font: inherit;
       font-weight: 700;
       cursor: pointer;
       border-radius: var(--radius-sm);
-      padding: 9px 16px;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      background: var(--grad);
+      padding: 10px 18px;
+      border: 1px solid transparent;
+      background: var(--primary);
       color: var(--primary-ink);
       text-decoration: none;
       display: inline-flex;
@@ -285,38 +333,30 @@
       justify-content: center;
       gap: 6px;
       min-height: 42px;
-      box-shadow: var(--btn-3d);
-      transition: transform .15s cubic-bezier(.2,.8,.2,1), box-shadow .15s ease, filter .15s ease;
-      position: relative;
-      transform-style: preserve-3d;
+      transition: background .15s ease, transform .15s ease, opacity .15s ease;
     }
-    button:hover:not(:disabled), .btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
-    button:active:not(:disabled), .btn:active {
-      transform: translateY(2px);
-      box-shadow: 0 1px 0 #0284c7, 0 3px 8px rgba(56, 189, 248, 0.3);
-    }
-    button:disabled { opacity: .55; cursor: wait; }
+    button:hover:not(:disabled), .btn:hover { background: var(--primary-hover); }
+    button:disabled { opacity: .55; cursor: not-allowed; }
 
     button.ghost, .btn.ghost {
-      background: var(--card-2);
+      background: var(--card);
       color: var(--text);
       border-color: var(--border);
-      box-shadow: var(--btn-ghost-3d);
     }
-    button.ghost:active:not(:disabled), .btn.ghost:active {
-      transform: translateY(2px);
-      box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2);
+    button.ghost:hover:not(:disabled), .btn.ghost:hover {
+      background: var(--card-2);
+      border-color: var(--primary);
     }
-
     button.danger, .btn.danger {
-      background: color-mix(in srgb, var(--danger) 12%, transparent);
+      background: rgba(225, 29, 72, 0.1);
       color: var(--danger);
-      border-color: color-mix(in srgb, var(--danger) 45%, transparent);
-      box-shadow: 0 3px 0 color-mix(in srgb, var(--danger) 30%, transparent), inset 0 1px 0 rgba(255,255,255,.08);
+      border-color: rgba(225, 29, 72, 0.35);
     }
-
-    button.sm, .btn.sm { padding: 6px 12px; min-height: 34px; font-size: .84rem; border-radius: 9px; }
-    button.icon { min-width: 42px; padding: 8px; }
+    button.danger:hover:not(:disabled), .btn.danger:hover {
+      background: rgba(225, 29, 72, 0.18);
+    }
+    button.sm, .btn.sm { padding: 6px 12px; min-height: 34px; font-size: .84rem; }
+    button.icon { min-width: 38px; min-height: 38px; padding: 6px; }
 
     .chip {
       font: inherit;
@@ -325,319 +365,431 @@
       padding: 7px 14px;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: var(--card-2);
+      background: var(--card);
       color: var(--text);
       cursor: pointer;
       min-height: 34px;
-      box-shadow: 0 3px 0 rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.08);
-      transition: all .18s ease;
     }
-    .chip:hover { border-color: var(--border-hi); transform: translateY(-2px); }
+    .chip:hover { border-color: var(--primary); color: var(--primary); background: var(--card); }
     button.active-chip, .chip.active {
-      background: var(--grad);
-      color: var(--primary-ink);
-      border-color: rgba(255,255,255,.35);
-      box-shadow: var(--btn-3d);
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
     }
 
-    label { display: grid; gap: 6px; font-size: .88rem; font-weight: 600; color: var(--muted); margin-top: 12px; }
+    label { display: grid; gap: 6px; font-size: .86rem; font-weight: 600; color: var(--muted); margin-top: 12px; }
     label:first-child { margin-top: 0; }
     input, select, textarea {
       font: inherit;
       color: var(--text);
-      background: color-mix(in srgb, var(--surface) 82%, transparent);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      padding: 10px 14px;
+      padding: 10px 13px;
       width: 100%;
       min-width: 0;
-      min-height: 44px;
-      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.22), 0 1px 0 rgba(255, 255, 255, 0.05);
-      transition: border-color .2s ease, box-shadow .2s ease;
+      min-height: 42px;
+      transition: border-color .15s ease, box-shadow .15s ease;
     }
     input:focus, select:focus, textarea:focus {
       outline: none;
       border-color: var(--primary);
-      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.2), 0 0 0 3px rgba(56, 189, 248, 0.22);
+      box-shadow: 0 0 0 3px var(--primary-soft);
     }
     textarea { min-height: 88px; resize: vertical; }
-    input[type="checkbox"] { width: auto; min-height: 0; accent-color: var(--primary); box-shadow: none; }
-    .check { display: flex; align-items: center; gap: 8px; color: var(--text); margin-top: 10px; font-size: .95rem; }
+    input[type="checkbox"] { width: auto; min-height: 0; accent-color: var(--primary); }
+    .check { display: flex; align-items: center; gap: 8px; color: var(--text); margin-top: 10px; font-size: .92rem; }
     form .submit { width: 100%; margin-top: 16px; }
     .field-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 14px; }
 
-    /* ---------- 3D Spinning Cube Emblem ---------- */
-    .cube-scene { width: 68px; height: 68px; margin: 4px auto 18px; perspective: 400px; }
-    .cube-3d { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; animation: spinCube 9s infinite linear; }
-    @keyframes spinCube {
-      0% { transform: rotateX(-20deg) rotateY(0deg); }
-      100% { transform: rotateX(-20deg) rotateY(360deg); }
+    /* =====================================================================
+       SCREENSHOT 1: PW TRUSTED STATS LANDING (GATE VIEW)
+       ===================================================================== */
+    .pw-landing {
+      padding: clamp(32px, 6vw, 68px) 0 48px;
+      text-align: center;
     }
-    .cube-face {
-      position: absolute;
-      inset: 0;
-      display: grid;
-      place-items: center;
-      font-weight: 900;
-      font-size: 1.25rem;
-      color: var(--primary-ink);
-      background: var(--grad);
-      border: 1.5px solid rgba(255, 255, 255, 0.55);
-      border-radius: 12px;
-      box-shadow: inset 0 0 16px rgba(255, 255, 255, 0.25), 0 0 22px rgba(56, 189, 248, 0.35);
-      opacity: 0.92;
-    }
-    .cube-face.front  { transform: translateZ(34px); }
-    .cube-face.back   { transform: rotateY(180deg) translateZ(34px); }
-    .cube-face.right  { transform: rotateY(90deg) translateZ(34px); }
-    .cube-face.left   { transform: rotateY(-90deg) translateZ(34px); }
-    .cube-face.top    { transform: rotateX(90deg) translateZ(34px); }
-    .cube-face.bottom { transform: rotateX(-90deg) translateZ(34px); }
-
-    .demo-key-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 10px;
-      padding: 6px 12px;
-      min-height: 32px;
-      border-radius: 999px;
-      background: var(--grad-soft);
-      border: 1px dashed var(--border-hi);
-      color: var(--primary);
-      font-size: .8rem;
-      box-shadow: none;
-      cursor: pointer;
-      transition: transform .15s ease, background .2s ease;
-    }
-    .demo-key-pill:hover { transform: translateY(-1px); background: color-mix(in srgb, var(--primary) 22%, transparent); }
-
-    /* ---------- Badges & Cards ---------- */
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-size: .75rem;
-      font-weight: 700;
-      border: 1px solid var(--border);
-      background: color-mix(in srgb, var(--surface) 60%, transparent);
-      box-shadow: 0 2px 6px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.12);
-      white-space: nowrap;
-    }
-    .badge.star { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 50%, transparent); background: color-mix(in srgb, var(--warn) 12%, transparent); }
-    .badge.ads-free { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 50%, transparent); background: color-mix(in srgb, var(--ok) 12%, transparent); }
-    .badge.with-ads { color: var(--muted); }
-    .badge.active, .badge.ok { color: var(--ok); }
-    .badge.used { color: var(--primary); }
-    .badge.expired, .badge.disabled, .badge.blocked { color: var(--warn); }
-    .badge.revoked, .badge.hidden { color: var(--danger); }
-
-    .inst-card { display: flex; flex-direction: column; gap: 12px; transform-style: preserve-3d; }
-    .inst-card:hover { box-shadow: var(--shadow-3d-hover); border-color: var(--border-hi); }
-    .inst-card.is-star {
-      border-color: color-mix(in srgb, var(--warn) 48%, transparent);
-      background: linear-gradient(160deg, color-mix(in srgb, var(--warn) 8%, var(--card)), var(--card));
-    }
-
-    .inst-head { display: flex; align-items: center; gap: 13px; transform: translateZ(16px); }
-    .inst-logo {
-      width: 50px;
-      height: 50px;
-      border-radius: 14px;
-      background: var(--card-2);
-      border: 1px solid var(--border);
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      flex: none;
+    .pw-landing-title {
+      font-size: clamp(1.75rem, 3.6vw, 2.45rem);
       font-weight: 800;
-      color: var(--primary);
-      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.16);
-      transition: transform .25s ease;
+      color: var(--text);
+      margin-bottom: 10px;
     }
-    .inst-card:hover .inst-logo { transform: translateZ(24px) scale(1.06); }
-    .inst-logo img { width: 100%; height: 100%; object-fit: cover; }
-    .inst-name { font-weight: 800; font-size: 1.04rem; word-break: break-word; }
-    .badges { display: flex; gap: 6px; flex-wrap: wrap; transform: translateZ(12px); }
-    .inst-desc { color: var(--muted); font-size: .92rem; flex: 1; margin: 0; transform: translateZ(8px); }
-    .inst-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; transform: translateZ(20px); }
+    .pw-landing-sub {
+      color: var(--muted);
+      font-size: clamp(.95rem, 1.5vw, 1.08rem);
+      max-width: 680px;
+      margin: 0 auto 38px;
+      font-weight: 500;
+    }
 
-    .empty { text-align: center; padding: 40px 18px; color: var(--muted); }
-    .empty h3 { color: var(--text); }
+    .pw-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 1080px;
+      margin: 0 auto 38px;
+    }
+    .pw-stat-card {
+      border-radius: 12px;
+      padding: clamp(34px, 4.5vw, 52px) 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid transparent;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .pw-stat-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .pw-stat-card.c1 { background: var(--pastel-1); border-color: var(--pastel-1-border); }
+    .pw-stat-card.c2 { background: var(--pastel-2); border-color: var(--pastel-2-border); }
+    .pw-stat-card.c3 { background: var(--pastel-3); border-color: var(--pastel-3-border); }
+    .pw-stat-card.c4 { background: var(--pastel-4); border-color: var(--pastel-4-border); }
 
-    /* ---------- Hero & Toolbar ---------- */
+    .pw-stat-num {
+      font-size: clamp(1.85rem, 3vw, 2.35rem);
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .pw-stat-label {
+      font-size: .98rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .pw-get-started-btn {
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 13px 46px;
+      min-height: 50px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 8px 20px rgba(90, 75, 218, 0.28);
+    }
+    .pw-get-started-btn:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    /* =====================================================================
+       SCREENSHOT 2: KEY POPUP MODAL
+       ===================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(4px);
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      z-index: 60;
+    }
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(20px, 3vw, 28px);
+      width: min(460px, 100%);
+      max-height: calc(100vh - 32px);
+      overflow: auto;
+      box-shadow: var(--shadow-modal);
+      animation: modalIn .22s ease;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(14px) scale(.97); }
+      to { opacity: 1; transform: none; }
+    }
+
+    /* Exact Screenshot 2 Key Modal Layout */
+    .pw-key-modal {
+      padding: 0;
+      overflow: hidden;
+      width: min(440px, 100%);
+      position: relative;
+    }
+    .pw-key-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      width: 34px;
+      height: 34px;
+      min-height: 34px;
+      padding: 0;
+      font-size: 1.25rem;
+      border-radius: 50%;
+    }
+    .pw-key-modal-close:hover {
+      background: var(--card-2);
+      color: var(--text);
+    }
+    .pw-key-modal-body {
+      padding: 26px 28px 22px;
+    }
+    .pw-key-illustration {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .pw-key-heading-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .pw-key-heading {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 0;
+    }
+    .pw-dots-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      background: #fbd36b;
+      border: 1.5px solid #2b2f36;
+      border-radius: 999px;
+      padding: 3px 9px;
+      height: 22px;
+    }
+    .pw-dots-pill span {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #ffffff;
+      display: block;
+    }
+
+    .pw-key-input-group {
+      display: flex;
+      align-items: center;
+      border: 1.5px solid var(--primary);
+      border-radius: 8px;
+      background: var(--surface);
+      overflow: hidden;
+      transition: box-shadow .15s ease;
+    }
+    .pw-key-input-group:focus-within {
+      box-shadow: 0 0 0 3px var(--primary-soft);
+    }
+    .pw-key-prefix {
+      padding: 0 12px;
+      font-weight: 700;
+      font-size: .88rem;
+      color: var(--text);
+      border-right: 1px solid var(--border);
+      height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--bg-soft);
+      white-space: nowrap;
+      flex: none;
+    }
+    .pw-key-input-group input {
+      border: none;
+      box-shadow: none;
+      height: 44px;
+      min-height: 44px;
+      padding: 8px 12px;
+      font-size: .95rem;
+      font-weight: 600;
+      letter-spacing: .4px;
+      background: transparent;
+    }
+    .pw-key-input-group input:focus {
+      box-shadow: none;
+    }
+    .pw-key-hint {
+      font-size: .78rem;
+      color: var(--muted);
+      margin-top: 8px;
+      margin-bottom: 0;
+    }
+    .pw-key-submit {
+      width: 100%;
+      margin-top: 22px;
+      min-height: 46px;
+      border-radius: 8px;
+      font-size: .98rem;
+      font-weight: 700;
+      background: #9ca3af;
+      color: #ffffff;
+      border: none;
+      transition: background .2s ease, transform .15s ease;
+    }
+    .pw-key-submit.ready {
+      background: var(--primary);
+    }
+    .pw-key-submit.ready:hover {
+      background: var(--primary-hover);
+    }
+    .pw-key-footer {
+      background: var(--modal-footer-bg);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: .82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    .pw-key-footer strong { color: var(--text); }
+
+    /* ---------- Directory Cards & Toolbar ---------- */
     .hero {
       padding: 26px 24px;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
       border-radius: var(--radius);
-      background: linear-gradient(135deg, rgba(56,189,248,.12), rgba(129,140,248,.10) 60%, rgba(192,132,252,.08));
+      background: linear-gradient(135deg, var(--pastel-4) 0%, var(--pastel-3) 100%);
       border: 1px solid var(--border);
-      box-shadow: var(--shadow-3d);
-      position: relative;
-      overflow: hidden;
     }
-    .hero::before {
-      content: "";
-      position: absolute;
-      width: 240px;
-      height: 240px;
-      right: -40px;
-      top: -80px;
-      background: radial-gradient(circle, rgba(56,189,248,.24), transparent 70%);
-      pointer-events: none;
-    }
-    .hero h1 { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: .35rem; }
-    .hero p { color: var(--muted); max-width: 680px; margin-bottom: 0; }
+    .hero h1 { color: var(--text); margin-bottom: .35rem; }
+    .hero p { color: var(--muted); max-width: 680px; margin-bottom: 0; font-weight: 500; }
 
     .toolbar { display: grid; grid-template-columns: minmax(0,1fr) auto auto; gap: 10px; align-items: center; margin: 16px 0; }
     .chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 8px; scrollbar-width: thin; }
     .chips .chip { flex: none; }
     .count-line { color: var(--muted); font-size: .9rem; font-weight: 600; margin: 6px 0 14px; }
 
-    /* ---------- Modal, Toast ---------- */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 23, 0.72);
-      backdrop-filter: blur(8px);
-      display: grid;
-      place-items: center;
-      padding: 16px;
-      z-index: 60;
-      perspective: 1000px;
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: .74rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      white-space: nowrap;
     }
-    .modal {
-      background: var(--card-solid);
-      border: 1px solid var(--border-hi);
-      border-radius: var(--radius);
-      padding: clamp(20px, 3vw, 28px);
-      width: min(480px, 100%);
-      max-height: calc(100vh - 32px);
-      overflow: auto;
-      box-shadow: var(--shadow-3d-hover);
-      animation: modal3dIn .28s cubic-bezier(.2,.8,.2,1);
+    .badge.star { color: #b45309; border-color: #fcd34d; background: #fef3c7; }
+    :root[data-theme="dark"] .badge.star { color: #fbbf24; border-color: rgba(251,191,36,.35); background: rgba(251,191,36,.12); }
+    .badge.ads-free { color: #047857; border-color: #a7f3d0; background: #d1fae5; }
+    :root[data-theme="dark"] .badge.ads-free { color: #34d399; border-color: rgba(52,211,153,.35); background: rgba(52,211,153,.12); }
+    .badge.with-ads { color: var(--muted); }
+    .badge.active, .badge.ok { color: var(--ok); }
+    .badge.expired, .badge.disabled, .badge.blocked { color: var(--warn); }
+    .badge.revoked, .badge.hidden { color: var(--danger); }
+
+    .inst-card { display: flex; flex-direction: column; gap: 12px; }
+    .inst-card:hover { box-shadow: var(--shadow-md); border-color: var(--primary); transform: translateY(-2px); }
+    .inst-card.is-star { border-color: var(--pastel-1-border); }
+
+    .inst-head { display: flex; align-items: center; gap: 12px; }
+    .inst-logo {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: var(--primary-soft); border: 1px solid var(--border);
+      display: grid; place-items: center; overflow: hidden; flex: none;
+      font-weight: 800; color: var(--primary);
     }
-    @keyframes modal3dIn {
-      from { opacity: 0; transform: rotateX(10deg) translateY(18px) scale(.96); }
-      to { opacity: 1; transform: none; }
-    }
-    .modal.wide { width: min(640px, 100%); }
-    .tabs { display: flex; gap: 8px; margin-bottom: 12px; }
-    .tab-btn { flex: 1; background: var(--card-2); color: var(--muted); border: 1px solid var(--border); box-shadow: none; }
-    .tab-btn[aria-selected="true"] { background: var(--grad); color: var(--primary-ink); box-shadow: var(--btn-3d); }
+    .inst-logo img { width: 100%; height: 100%; object-fit: cover; }
+    .inst-name { font-weight: 800; font-size: 1.02rem; word-break: break-word; }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+    .inst-desc { color: var(--muted); font-size: .9rem; flex: 1; margin: 0; }
+    .inst-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+
+    .empty { text-align: center; padding: 40px 18px; color: var(--muted); }
+    .empty h3 { color: var(--text); }
+
+    /* ---------- Tabs & Toasts ---------- */
+    .tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+    .tab-btn { flex: 1; background: var(--card-2); color: var(--muted); border: 1px solid var(--border); }
+    .tab-btn[aria-selected="true"] { background: var(--primary); color: #ffffff; border-color: var(--primary); }
 
     .toast-stack { position: fixed; right: 16px; bottom: 16px; display: grid; gap: 8px; z-index: 80; max-width: min(360px, calc(100vw - 32px)); }
     .toast {
-      background: var(--card-solid);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--primary);
-      border-radius: var(--radius-sm);
-      padding: 12px 16px;
-      box-shadow: var(--shadow-3d);
-      font-size: .92rem;
-      font-weight: 600;
-      animation: rise .25s cubic-bezier(.2,.8,.2,1);
+      background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--primary);
+      border-radius: var(--radius-sm); padding: 12px 16px; box-shadow: var(--shadow-md);
+      font-size: .9rem; font-weight: 600; animation: fadeIn .2s ease;
     }
     .toast.ok { border-left-color: var(--ok); }
     .toast.err { border-left-color: var(--danger); }
-    @keyframes rise { from { transform: translateY(12px) scale(.96); opacity: 0; } to { transform: none; opacity: 1; } }
 
     /* ---------- Dashboard & Guide ---------- */
     .profile-head { display: flex; align-items: center; gap: 14px; }
     .avatar {
-      width: 60px; height: 60px; border-radius: 18px; background: var(--grad); color: var(--primary-ink);
-      display: grid; place-items: center; font-weight: 900; font-size: 1.4rem; flex: none; box-shadow: var(--btn-3d);
+      width: 58px; height: 58px; border-radius: 16px; background: var(--primary); color: #ffffff;
+      display: grid; place-items: center; font-weight: 800; font-size: 1.4rem; flex: none;
     }
     .stat {
-      background: var(--card); backdrop-filter: blur(14px); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 16px; display: grid; gap: 4px; min-width: 0;
-      box-shadow: var(--shadow-3d); transition: transform .25s ease, border-color .25s ease;
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 16px; display: grid; gap: 4px; min-width: 0; box-shadow: var(--shadow-sm);
     }
-    .stat:hover { transform: translateY(-3px); border-color: var(--border-hi); }
-    .stat strong {
-      font-size: 1.65rem; word-break: break-word; background: var(--grad);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
+    .stat strong { font-size: 1.6rem; color: var(--primary); word-break: break-word; }
 
     .guide-layout { display: grid; grid-template-columns: 250px minmax(0,1fr); gap: 20px; align-items: start; }
-    .toc { position: sticky; top: 82px; display: grid; gap: 4px; }
-    .toc a { padding: 8px 10px; border-radius: 8px; text-decoration: none; color: var(--muted); font-size: .92rem; transition: all .15s ease; }
-    .toc a:hover { background: var(--card-2); color: var(--text); transform: translateX(3px); }
-    .guide-section { scroll-margin-top: 82px; }
+    .toc { position: sticky; top: 84px; display: grid; gap: 4px; }
+    .toc a { padding: 8px 10px; border-radius: 8px; text-decoration: none; color: var(--muted); font-size: .9rem; font-weight: 600; }
+    .toc a:hover { background: var(--card-2); color: var(--primary); }
+    .guide-section { scroll-margin-top: 84px; }
     .guide-section h2 { display: flex; gap: 10px; align-items: center; }
     .num {
-      display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 10px;
-      background: var(--grad); color: var(--primary-ink); font-weight: 800; font-size: .9rem; flex: none; box-shadow: 0 3px 0 #0284c7;
+      display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 8px;
+      background: var(--primary); color: #ffffff; font-weight: 800; font-size: .88rem; flex: none;
     }
 
-    /* ---------- Tables ---------- */
-    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); background: color-mix(in srgb, var(--surface) 65%, transparent); }
+    /* ---------- Tables & Charts (Admin) ---------- */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
     table { width: 100%; border-collapse: collapse; font-size: .9rem; }
     th, td { text-align: left; padding: 11px 13px; border-bottom: 1px solid var(--border); vertical-align: middle; }
     th { color: var(--muted); font-weight: 700; background: var(--card-2); white-space: nowrap; }
-    tr:hover td { background: color-mix(in srgb, var(--primary) 4%, transparent); }
+    tr:hover td { background: var(--bg-soft); }
     td .actions, .actions { display: flex; flex-wrap: wrap; gap: 6px; }
     .key-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
     .key-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; background: var(--card-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 14px; }
-    .key-list .key { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 1.02rem; letter-spacing: .5px; word-break: break-all; }
+    .key-list .key { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 1rem; word-break: break-all; }
     .log { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; max-height: 360px; overflow: auto; font-size: .88rem; }
-    .log li { padding: 10px 12px; border-radius: 10px; background: var(--card-2); border: 1px solid var(--border); word-break: break-word; }
-    .log .fail { color: var(--danger); }
+    .log li { padding: 10px 12px; border-radius: var(--radius-sm); background: var(--card-2); border: 1px solid var(--border); word-break: break-word; }
 
-    /* ---------- 3D Extruded Charts ---------- */
-    .bars { display: flex; align-items: flex-end; gap: 8px; height: 190px; padding: 16px 6px 4px; overflow-x: auto; perspective: 600px; }
+    .bars { display: flex; align-items: flex-end; gap: 8px; height: 180px; padding: 16px 6px 4px; overflow-x: auto; }
     .bar-col { flex: 1 0 22px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; min-width: 22px; }
-    .bar {
-      width: 100%;
-      background: linear-gradient(180deg, #38bdf8 0%, #6366f1 100%);
-      border-radius: 6px 6px 2px 2px;
-      min-height: 4px;
-      position: relative;
-      box-shadow: 4px 0 0 rgba(79, 70, 229, 0.55), 0 -2px 0 rgba(186, 230, 253, 0.65), 0 6px 14px rgba(56, 189, 248, 0.25);
-      transition: transform .2s ease, filter .2s ease;
-    }
-    .bar:hover { transform: scaleY(1.06) translateY(-2px); filter: brightness(1.18); }
-    .bar-label { font-size: .68rem; color: var(--muted); margin-top: 6px; white-space: nowrap; height: 18px; }
+    .bar { width: 100%; background: var(--primary); border-radius: 6px 6px 2px 2px; min-height: 4px; opacity: .88; transition: opacity .15s ease; }
+    .bar:hover { opacity: 1; }
+    .bar-label { font-size: .68rem; color: var(--muted); margin-top: 6px; white-space: nowrap; }
     .bar-value { font-size: .72rem; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+
     .hbar { display: grid; gap: 10px; }
     .hbar-row { display: grid; grid-template-columns: minmax(100px, 190px) 1fr auto; gap: 12px; align-items: center; font-size: .9rem; }
-    .hbar-track { background: var(--card-2); border-radius: 99px; height: 12px; overflow: hidden; border: 1px solid var(--border); box-shadow: inset 0 2px 4px rgba(0,0,0,.25); }
-    .hbar-fill { height: 100%; background: var(--grad); border-radius: 99px; box-shadow: 0 0 10px rgba(56,189,248,.4); }
+    .hbar-track { background: var(--card-2); border-radius: 99px; height: 10px; overflow: hidden; border: 1px solid var(--border); }
+    .hbar-fill { height: 100%; background: var(--primary); border-radius: 99px; }
 
-    /* ---------- Notifications ---------- */
+    /* ---------- Notifications & Admin Shell ---------- */
     .bell { position: relative; }
-    .bell .count { position: absolute; top: -5px; right: -5px; background: var(--danger); color: #fff; border-radius: 999px; font-size: .7rem; padding: 2px 6px; font-weight: 800; box-shadow: 0 2px 6px rgba(244,63,94,.5); }
-    .notif-panel { position: absolute; right: 0; top: 48px; width: min(360px, calc(100vw - 24px)); max-height: 420px; overflow: auto; background: var(--card-solid); border: 1px solid var(--border-hi); border-radius: var(--radius); box-shadow: var(--shadow-3d-hover); padding: 12px; z-index: 70; }
-    .notif-item { padding: 10px 12px; border-radius: 10px; background: var(--card-2); margin-bottom: 8px; font-size: .88rem; list-style: none; }
+    .bell .count { position: absolute; top: -5px; right: -5px; background: var(--danger); color: #fff; border-radius: 999px; font-size: .7rem; padding: 2px 6px; font-weight: 800; }
+    .notif-panel { position: absolute; right: 0; top: 46px; width: min(360px, calc(100vw - 24px)); max-height: 420px; overflow: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-md); padding: 12px; z-index: 70; }
+    .notif-item { padding: 10px 12px; border-radius: var(--radius-sm); background: var(--card-2); margin-bottom: 8px; font-size: .88rem; list-style: none; }
     .notif-item.unread { border-left: 3px solid var(--primary); }
     .live-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); margin-right: 6px; }
-    .live-dot.on { background: var(--ok); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ok) 25%, transparent); }
+    .live-dot.on { background: var(--ok); }
 
-    /* ---------- Admin Shell ---------- */
-    .admin-shell { display: grid; grid-template-columns: 240px minmax(0,1fr); min-height: calc(100vh - 67px); }
+    .admin-shell { display: grid; grid-template-columns: 240px minmax(0,1fr); min-height: calc(100vh - 71px); }
     .admin-side {
-      background: color-mix(in srgb, var(--surface) 84%, transparent);
-      backdrop-filter: blur(18px);
-      border-right: 1px solid var(--border);
-      padding: 18px 14px;
-      position: sticky;
-      top: 67px;
-      height: calc(100vh - 67px);
-      overflow-y: auto;
+      background: var(--bg-soft); border-right: 1px solid var(--border);
+      padding: 18px 14px; position: sticky; top: 71px; height: calc(100vh - 71px); overflow-y: auto;
     }
     .admin-side nav { display: grid; gap: 6px; margin-top: 16px; }
-    .admin-side nav button { background: transparent; color: var(--muted); text-align: left; justify-content: flex-start; border-color: transparent; box-shadow: none; }
-    .admin-side nav button:hover { background: var(--card-2); color: var(--text); transform: translateX(3px); }
-    .admin-side nav button[aria-current="page"] { background: var(--grad-soft); color: var(--primary); border-color: var(--border-hi); box-shadow: inset 0 1px 0 rgba(255,255,255,.12); }
+    .admin-side nav button { background: transparent; color: var(--muted); text-align: left; justify-content: flex-start; border-color: transparent; }
+    .admin-side nav button:hover { background: var(--card); color: var(--text); }
+    .admin-side nav button[aria-current="page"] { background: var(--primary-soft); color: var(--primary); }
     .admin-main { padding: 22px clamp(14px,3vw,28px) 54px; min-width: 0; }
     .admin-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
-    .admin-view { display: grid; gap: 18px; animation: pageFadeIn .25s ease; }
-    .admin-view[hidden] { display: none !important; }
+    .admin-view { display: grid; gap: 18px; animation: fadeIn .2s ease; }
 
     /* ---------- Responsive ---------- */
-    @media (max-width: 1024px) {
+    @media (max-width: 1080px) {
+      .pw-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .grid-2 { grid-template-columns: 1fr; }
       .guide-layout { grid-template-columns: 1fr; }
       .toc { position: static; grid-template-columns: repeat(2, minmax(0,1fr)); }
@@ -645,38 +797,41 @@
       .admin-side { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--border); }
       .admin-side nav { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
     }
-    @media (max-width: 760px) {
-      .nav-links { display: none; position: absolute; top: 66px; left: 0; right: 0; flex-direction: column; align-items: stretch; background: var(--card-solid); border-bottom: 1px solid var(--border); padding: 12px; box-shadow: var(--shadow-3d); }
+    @media (max-width: 880px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 71px; left: 0; right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        padding: 14px;
+        gap: 10px;
+        box-shadow: var(--shadow-md);
+      }
       .nav-links.open { display: flex; }
+      .nav-main-group, .nav-right-group { flex-direction: column; align-items: stretch; margin-left: 0; gap: 6px; }
       .nav-menu-btn { display: inline-flex; }
       .toolbar { grid-template-columns: 1fr; }
       .toc { grid-template-columns: 1fr; }
       .hbar-row { grid-template-columns: 1fr; gap: 4px; }
-      .admin-side nav { grid-template-columns: repeat(2, minmax(0,1fr)); }
-      .toast-stack { left: 12px; right: 12px; max-width: none; bottom: 12px; }
-      td, th { padding: 8px; }
     }
-    @media (max-width: 420px) { .grid-cards { grid-template-columns: 1fr; } }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation: none !important; transition: none !important; }
-      .tilt-3d { transform: none !important; }
+    @media (max-width: 520px) {
+      .pw-stats-grid { grid-template-columns: 1fr; }
+      .all-courses-btn { display: none; }
     }
 
-    .brand-row { margin-bottom: 12px; }
-    .lang-select { width: auto; min-height: 38px; padding: 6px 10px; }
+    .lang-select { width: auto; min-height: 38px; padding: 6px 10px; font-size: .88rem; }
     .mt-12 { margin-top: 14px; }
     .w-full { width: 100%; }
-    .hidden-el { display: none !important; }
     .log.full { max-height: none; }
     dl { margin: 0; }
     dd { margin: 0; }
-    .compat-banner { display: flex; align-items: center; gap: 12px; justify-content: space-between; flex-wrap: wrap; background: color-mix(in srgb, var(--warn) 18%, var(--surface)); border-bottom: 1px solid color-mix(in srgb, var(--warn) 50%, transparent); padding: 10px 16px; font-size: .92rem; }
+    .compat-banner { display: flex; align-items: center; gap: 12px; justify-content: space-between; flex-wrap: wrap; background: var(--pastel-1); border-bottom: 1px solid var(--border); padding: 10px 16px; font-size: .9rem; }
   </style>
 </head>
 <body>
-
-  <!-- Interactive 3D Geometric Background -->
-  <canvas id="bg3dCanvas" aria-hidden="true"></canvas>
 
   <!-- Shared Compatibility Banner -->
   <div class="compat-banner" id="compatBanner" role="alert" hidden>
@@ -684,68 +839,95 @@
     <button type="button" class="ghost sm" id="compatDismiss">Dismiss</button>
   </div>
 
-  <!-- Shared Global Navigation Header -->
+  <!-- ======================================================== -->
+  <!-- CLEAN PW-STYLE GLOBAL HEADER (STUDY KEDAR BRANDING)      -->
+  <!-- ======================================================== -->
   <header class="site-header" id="globalHeader">
     <div class="container">
       <a class="brand" id="brandHome" href="#/" aria-label="STUDY KEDAR home">
-        <span class="logo" data-logo><span>SK</span></span>
-        <span data-site-name>STUDY KEDAR</span>
+        <span class="logo-circle" data-logo><span>SK</span></span>
+        <span class="brand-name" data-site-name>STUDY KEDAR</span>
       </a>
+
+      <a href="#/" class="all-courses-btn" id="allPortalsBtn">
+        <span data-i18n="nav.allPortals">All Portals</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </a>
+
       <button class="ghost icon nav-menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="nav.menu">☰</button>
+
       <nav class="nav-links" id="navLinks" aria-label="Main">
-        <a href="#/" id="navHome" data-i18n="nav.home">Directory</a>
-        <a href="#/guide" id="navGuide" data-i18n="nav.guide">Help & Guide</a>
-        <a href="#/dashboard" id="navDashboard" data-i18n="nav.dashboard">My dashboard</a>
-        <a href="#/admin" id="navAdmin">Admin</a>
-        <button type="button" class="linkish" id="navSignIn" data-i18n="nav.signIn">Sign in</button>
-        <button type="button" class="linkish" id="navSignOut" data-i18n="common.logout" hidden>Sign out</button>
-        <label class="sr-only" for="langSelect" data-i18n="nav.language">Language</label>
-        <select id="langSelect" class="lang-select" aria-label="Language">
-          <option value="en">English</option>
-          <option value="hi">हिन्दी</option>
-        </select>
-        <button type="button" class="ghost icon" id="themeBtn" data-i18n-aria="nav.theme" aria-label="Toggle theme">◐</button>
+        <div class="nav-main-group">
+          <a class="social-nav-btn tg" id="navTelegramBtn" href="https://t.me/+a94TaTPRMxYyYmY1" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            <span data-i18n="nav.telegram">Telegram Channel</span>
+          </a>
+          <a class="social-nav-btn yt" id="navYoutubeBtn" href="https://youtube.com/shorts/JfU1PBM8ciM?si=sFGwB3L0jtFJib5c" target="_blank" rel="noopener noreferrer">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            <span data-i18n="nav.youtube">YouTube</span>
+          </a>
+          <a href="#/guide" class="nav-item" id="navGuide" data-i18n="nav.guide">Help & Guide</a>
+          <a href="#/dashboard" class="nav-item" id="navDashboard" data-i18n="nav.dashboard">Dashboard</a>
+          <a href="#/admin" class="nav-item" id="navAdmin">Admin</a>
+        </div>
+
+        <div class="nav-right-group">
+          <label class="sr-only" for="langSelect" data-i18n="nav.language">Language</label>
+          <select id="langSelect" class="lang-select" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+
+          <button type="button" class="ghost icon" id="themeBtn" data-i18n-aria="nav.theme" aria-label="Toggle theme" title="Toggle Bright / Dark Theme">🌙</button>
+
+          <!-- Unlocked student sign-in / sign-out -->
+          <button type="button" class="ghost sm" id="navSignIn" data-i18n="nav.signIn" hidden>Sign in</button>
+          <button type="button" class="ghost sm" id="navSignOut" data-i18n="common.logout" hidden>Sign out</button>
+
+          <!-- Key System Button (Replaces Login/Register in Screenshot 1) -->
+          <button type="button" class="header-cta-dark" id="navKeyBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+            <span id="navKeyBtnText" data-i18n="nav.keyAccess">Access Key</span>
+          </button>
+        </div>
       </nav>
     </div>
   </header>
 
-  <!-- ========================================== -->
-  <!-- PAGE 1: DIRECTORY PAGE                     -->
-  <!-- ========================================== -->
+  <!-- ======================================================== -->
+  <!-- PAGE 1: GATE LANDING (SCREENSHOT 1) + DIRECTORY          -->
+  <!-- ======================================================== -->
   <section id="page-directory" class="sk-page-container">
     <main class="container page">
-      <!-- 3D Access-key Vault Gate -->
-      <section id="gateView" class="centered" aria-labelledby="gateTitle">
-        <div class="card narrow tilt-3d" data-tilt>
-          <div class="cube-scene" aria-hidden="true">
-            <div class="cube-3d">
-              <div class="cube-face front">SK</div>
-              <div class="cube-face back">3D</div>
-              <div class="cube-face right">★</div>
-              <div class="cube-face left">⚡</div>
-              <div class="cube-face top">SK</div>
-              <div class="cube-face bottom">SK</div>
-            </div>
+
+      <!-- Gate View: Clean PW Trusted Stats Screen -->
+      <section id="gateView" class="pw-landing" aria-labelledby="landingTitle">
+        <h1 id="landingTitle" class="pw-landing-title" data-i18n="landing.title">A Platform Trusted by Students Worldwide</h1>
+        <p class="pw-landing-sub" data-i18n="landing.subtitle">Don't Just Take Our Word for It. Delve into the Numbers and Witness the Excellence for Yourself!</p>
+
+        <div class="pw-stats-grid">
+          <div class="pw-stat-card c1">
+            <div class="pw-stat-num">15 Million+</div>
+            <div class="pw-stat-label" data-i18n="landing.stat1">Happy Students</div>
           </div>
-          <div class="brand brand-row" style="justify-content:center; width:100%;">
-            <strong data-site-name style="font-size:1.1rem;">STUDY KEDAR</strong>
+          <div class="pw-stat-card c2">
+            <div class="pw-stat-num">24000+</div>
+            <div class="pw-stat-label" data-i18n="landing.stat2">Mock Tests</div>
           </div>
-          <h1 id="gateTitle" data-i18n="gate.title" style="text-align:center;">Enter your access key</h1>
-          <p class="muted" data-i18n="gate.subtitle" style="text-align:center;">Your access key unlocks the institute directory.</p>
-          <form id="keyForm" novalidate>
-            <label for="accessKey"><span data-i18n="gate.label">Access key</span>
-              <input id="accessKey" name="key" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="64" required data-i18n-placeholder="gate.hint" placeholder="SK-XXXX-XXXX-XXXX-XXXX">
-            </label>
-            <button type="button" class="demo-key-pill" id="fillemoKey" title="Click to autofill demo key">
-              <span>:</span> <span class="mono"></span>
-            </button>
-            <button type="submit" class="submit" id="unlockBtn" data-i18n="gate.submit">Unlock</button>
-            <p class="error" id="gateError" role="alert" hidden></p>
-          </form>
+          <div class="pw-stat-card c3">
+            <div class="pw-stat-num">14000+</div>
+            <div class="pw-stat-label" data-i18n="landing.stat3">Video Lectures</div>
+          </div>
+          <div class="pw-stat-card c4">
+            <div class="pw-stat-num">80000+</div>
+            <div class="pw-stat-label" data-i18n="landing.stat4">Practice Papers</div>
+          </div>
         </div>
+
+        <button type="button" class="pw-get-started-btn" id="getStartedBtn" data-i18n="landing.cta">Get Started</button>
       </section>
 
-      <!-- Directory -->
+      <!-- Unlocked Directory View (PW Clean Theme) -->
       <section id="directoryView" hidden aria-labelledby="heroTitle">
         <div class="hero">
           <h1 id="heroTitle" data-site-name>STUDY KEDAR</h1>
@@ -777,6 +959,58 @@
       </section>
     </main>
 
+    <!-- ======================================================== -->
+    <!-- ACCESS KEY MODAL (EXACT SCREENSHOT 2 LAYOUT, NO DEMO KEY)-->
+    <!-- ======================================================== -->
+    <div id="keyModal" class="modal-backdrop" hidden>
+      <div class="modal pw-key-modal" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+        <button type="button" class="pw-key-modal-close" id="keyModalClose" aria-label="Close">✕</button>
+
+        <div class="pw-key-modal-body">
+          <!-- Custom Scalloped Yellow Badge + SK Mobile Emblem -->
+          <div class="pw-key-illustration" aria-hidden="true">
+            <svg width="112" height="112" viewBox="0 0 120 120" fill="none">
+              <!-- Scalloped Yellow Seal -->
+              <path d="M60 6C65.5 6 69.5 11.5 74.8 13C80.1 14.5 86.2 11.8 90.3 15.6C94.4 19.4 93.4 26 96.4 30.8C99.4 35.6 106 37.1 107.6 42.5C109.2 47.9 104.2 53.2 104.2 59C104.2 64.8 109.2 70.1 107.6 75.5C106 80.9 99.4 82.4 96.4 87.2C93.4 92 94.4 98.6 90.3 102.4C86.2 106.2 80.1 103.5 74.8 105C69.5 106.5 65.5 112 60 112C54.5 112 50.5 106.5 45.2 105C39.9 103.5 33.8 106.2 29.7 102.4C25.6 98.6 26.6 92 23.6 87.2C20.6 82.4 14 80.9 12.4 75.5C10.8 70.1 15.8 64.8 15.8 59C15.8 53.2 10.8 47.9 12.4 42.5C14 37.1 20.6 35.6 23.6 30.8C26.6 26 25.6 19.4 29.7 15.6C33.8 11.8 39.9 14.5 45.2 13C50.5 11.5 54.5 6 60 6Z" fill="#FEF3C7" stroke="#1E293B" stroke-width="2.2"/>
+              <!-- Phone Body -->
+              <rect x="38" y="24" width="44" height="72" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
+              <line x1="55" y1="29" x2="65" y2="29" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+              <!-- SK Circle Emblem inside Phone -->
+              <circle cx="60" cy="52" r="13" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+              <circle cx="60" cy="52" r="10.5" fill="#111418"/>
+              <text x="60" y="56" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="9.5">SK</text>
+              <!-- Two Golden Yellow Bars -->
+              <rect x="46" y="72" width="28" height="5.5" rx="2.75" fill="#FBBF24"/>
+              <rect x="46" y="81" width="28" height="5.5" rx="2.75" fill="#FBBF24"/>
+            </svg>
+          </div>
+
+          <div class="pw-key-heading-row">
+            <h2 id="gateTitle" class="pw-key-heading" data-i18n="gate.title">Please enter your Access Key</h2>
+            <span class="pw-dots-pill" aria-hidden="true"><span></span><span></span><span></span></span>
+          </div>
+
+          <form id="keyForm" novalidate>
+            <div class="pw-key-input-group">
+              <span class="pw-key-prefix">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+                SK
+              </span>
+              <input id="accessKey" name="key" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="64" required data-i18n-placeholder="gate.hint" placeholder="E.g SK-XXXX-XXXX-XXXX-XXXX" aria-label="Access Key">
+            </div>
+            <p class="pw-key-hint" data-i18n="gate.subtitle">Enter your valid STUDY KEDAR access key</p>
+            <p class="error" id="gateError" role="alert" hidden></p>
+            <button type="submit" class="pw-key-submit" id="unlockBtn" data-i18n="gate.submit">Unlock Portal</button>
+          </form>
+        </div>
+
+        <div class="pw-key-footer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#1D74D2"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+          <span data-i18n="gate.securityNote">Never share your <strong>access key</strong> on unauthorised apps or websites</span>
+        </div>
+      </div>
+    </div>
+
     <!-- Sign-in / registration modal -->
     <div id="authModal" class="modal-backdrop" hidden>
       <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
@@ -784,7 +1018,7 @@
           <h2 id="authTitle" data-i18n="auth.signInTitle">Sign in to your account</h2>
           <button type="button" class="ghost icon sm" id="authClose" data-i18n-aria="common.close" aria-label="Close">✕</button>
         </div>
-        <div class="tabs" role="tablist">
+        <div class="tabs mt-12" role="tablist">
           <button type="button" class="tab-btn" role="tab" id="tabLogin" aria-selected="true" data-i18n="common.signIn">Sign in</button>
           <button type="button" class="tab-btn" role="tab" id="tabRegister" aria-selected="false" data-i18n="common.register">Create account</button>
         </div>
@@ -797,7 +1031,7 @@
         <form id="registerForm" novalidate hidden>
           <label><span data-i18n="auth.name">Full name</span><input id="regName" name="name" autocomplete="name" maxlength="80" required></label>
           <label><span data-i18n="auth.email">Email</span><input id="regEmail" type="email" name="email" autocomplete="email" maxlength="120" required></label>
-          <label><span data-i18n="auth.password">Password</span><input type="password" id="regPassword" type="password" name="password" autocomplete="new-password" minlength="8" maxlength="200" required><span class="small" data-i18n="auth.passwordHint">At least 8 characters</span></label>
+          <label><span data-i18n="auth.password">Password</span><input type="password" id="regPassword" name="password" autocomplete="new-password" minlength="8" maxlength="200" required><span class="small" data-i18n="auth.passwordHint">At least 8 characters</span></label>
           <button type="submit" class="submit" data-i18n="common.register">Create account</button>
           <p class="error" id="registerError" role="alert" hidden></p>
         </form>
@@ -805,9 +1039,9 @@
     </div>
   </section>
 
-  <!-- ========================================== -->
-  <!-- PAGE 2: DASHBOARD                          -->
-  <!-- ========================================== -->
+  <!-- ======================================================== -->
+  <!-- PAGE 2: STUDENT DASHBOARD                                -->
+  <!-- ======================================================== -->
   <section id="page-dashboard" class="sk-page-container" hidden>
     <main class="container page">
       <div class="section-title">
@@ -884,9 +1118,9 @@
     </main>
   </section>
 
-  <!-- ========================================== -->
-  <!-- PAGE 3: GUIDE                              -->
-  <!-- ========================================== -->
+  <!-- ======================================================== -->
+  <!-- PAGE 3: HELP & GUIDE                                     -->
+  <!-- ======================================================== -->
   <section id="page-guide" class="sk-page-container" hidden>
     <main class="container page">
       <div class="section-title">
@@ -902,21 +1136,21 @@
           <h3 id="tocTitle" data-i18n="guide.contents">Contents</h3>
           <nav id="toc" aria-label="Guide contents"></nav>
           <h3 class="mt-12" data-i18n="guide.contact">Need help?</h3>
-          <a class="btn sm" id="telegramLink" href="https://t.me/" target="_blank" rel="noopener noreferrer" data-i18n="guide.telegram">Join the official Telegram community</a>
+          <a class="btn sm" id="telegramLink" href="https://t.me/+a94TaTPRMxYyYmY1" target="_blank" rel="noopener noreferrer" data-i18n="guide.telegram">Join the official Telegram community</a>
         </aside>
         <div class="stack" id="sections"></div>
       </div>
     </main>
   </section>
 
-  <!-- ========================================== -->
-  <!-- PAGE 4: ADMIN CONSOLE                      -->
-  <!-- ========================================== -->
+  <!-- ======================================================== -->
+  <!-- PAGE 4: ADMIN CONSOLE                                    -->
+  <!-- ======================================================== -->
   <section id="page-admin" class="sk-page-container" hidden>
     <section class="centered" id="adminLoginView" hidden aria-labelledby="loginTitle">
-      <div class="card narrow tilt-3d" data-tilt>
-        <div class="brand brand-row"><span class="logo"><span>SK</span></span><strong>STUDY KEDAR Admin</strong></div>
-        <h1 id="loginTitle">Sign in</h1>
+      <div class="card narrow">
+        <div class="brand"><span class="logo-circle"><span>SK</span></span><strong>STUDY KEDAR Admin</strong></div>
+        <h1 id="loginTitle" class="mt-12">Sign in</h1>
         <form id="adminLoginForm" novalidate>
           <label>Username<input id="adminUser" name="username" autocomplete="username" maxlength="64" required></label>
           <label>Password<input id="adminPass" type="password" name="password" autocomplete="current-password" maxlength="200" required></label>
@@ -928,7 +1162,7 @@
 
     <div class="admin-shell" id="dashView">
       <aside class="admin-side" aria-label="Admin navigation">
-        <div class="brand"><span class="logo"><span>SK</span></span><strong>Admin Console</strong></div>
+        <div class="brand"><span class="logo-circle"><span>SK</span></span><strong>Admin Console</strong></div>
         <nav id="tabNav" aria-label="Sections">
           <button type="button" data-tab="overview" aria-current="page">Overview</button>
           <button type="button" data-tab="keys">Access keys</button>
@@ -1156,8 +1390,9 @@
             <form id="settingsForm" novalidate>
               <div class="field-row">
                 <label>Website name<input id="setName" value="STUDY KEDAR" maxlength="60" required></label>
-                <label>Logo URL (https)<input id="setLogo" maxlength="500" placeholder="https://…"></label>
-                <label>Telegram community link<input id="setTelegram" value="https://t.me/Team_secret_lecture_bot" maxlength="500" placeholder="https://t.me/…"></label>
+                <label>Logo URL (https)<input id="setLogo" maxlength="500" placeholder="https://files.catbox.moe/nunpv0.jpg"></label>
+                <label>Telegram channel link<input id="setTelegram" value="https://t.me/+a94TaTPRMxYyYmY1" maxlength="500" placeholder="https://t.me/…"></label>
+                <label>YouTube channel link<input id="setYoutube" value="https://youtube.com/shorts/JfU1PBM8ciM?si=ucw6zCAKZY9xSVhY" maxlength="500" placeholder="https://youtube.com/…"></label>
                 <label>Default language
                   <select id="setLang">
                     <option value="en">English</option>
@@ -1166,8 +1401,8 @@
                 </label>
                 <label>Default theme
                   <select id="setTheme">
-                    <option value="dark" selected>Dark</option>
-                    <option value="light">Light</option>
+                    <option value="light" selected>Bright (Light)</option>
+                    <option value="dark">Dark</option>
                   </select>
                 </label>
               </div>
@@ -1210,34 +1445,31 @@
     "common.search": "Search",
     "common.all": "All",
     "common.never": "Never",
-    "common.networkError": "Could not reach the server. Check your connection and try again.",
-    "common.next": "Next",
-    "common.previous": "Previous",
-    "common.finish": "Finish",
-    "common.skip": "Skip",
     "common.guide": "Help & Guide",
     "common.dashboard": "Dashboard",
-    "common.back": "Back",
-    "common.yes": "Yes",
-    "common.no": "No",
+    "nav.allPortals": "All Portals",
+    "nav.telegram": "Telegram Channel",
+    "nav.youtube": "YouTube",
     "nav.guide": "Help & Guide",
-    "nav.dashboard": "My dashboard",
+    "nav.dashboard": "Dashboard",
     "nav.signIn": "Sign in",
+    "nav.keyAccess": "Access Key",
     "nav.language": "Language",
     "nav.theme": "Toggle theme",
     "nav.menu": "Menu",
-    "nav.home": "Directory",
-    "gate.title": "Enter your access key",
-    "gate.subtitle": "Your access key unlocks the institute directory. Your administrator issues keys.",
-    "gate.label": "Access key",
-    "gate.submit": "Unlock",
-    "gate.checking": "Checking…",
-    "gate.empty": "Enter your access key.",
-    "gate.serverDown": "Could not reach the server. Please refresh and try again.",
-    "gate.hint": "Format: SK-XXXX-XXXX-XXXX-XXXX",
-    "gate.maintenance": "Maintenance in progress",
+    "landing.title": "A Platform Trusted by Students Worldwide",
+    "landing.subtitle": "Don't Just Take Our Word for It. Delve into the Numbers and Witness the Excellence for Yourself!",
+    "landing.stat1": "Happy Students",
+    "landing.stat2": "Mock Tests",
+    "landing.stat3": "Video Lectures",
+    "landing.stat4": "Practice Papers",
+    "landing.cta": "Get Started",
+    "gate.title": "Please enter your Access Key",
+    "gate.subtitle": "Enter your valid STUDY KEDAR access key",
+    "gate.submit": "Unlock Portal",
+    "gate.empty": "Please enter your access key.",
+    "gate.hint": "E.g SK-XXXX-XXXX-XXXX-XXXX",
     "directory.searchPlaceholder": "Search institutes, descriptions or categories…",
-    "directory.category": "Category",
     "directory.allCategories": "All categories",
     "directory.sort": "Sort by",
     "directory.sortDefault": "Recommended",
@@ -1251,37 +1483,22 @@
     "directory.visit": "Visit portal",
     "directory.emptyTitle": "No institutes found",
     "directory.emptyBody": "Try a different search or category.",
-    "directory.loginToBookmark": "Sign in to save bookmarks",
     "directory.countOne": "1 institute",
     "directory.countMany": "{count} institutes",
     "directory.bookmarkAdded": "Added to bookmarks",
     "directory.bookmarkRemoved": "Removed from bookmarks",
-    "directory.opening": "Opening portal…",
-    "directory.popupBlocked": "Your browser blocked the new tab. Allow pop-ups for this site and try again.",
-    "directory.unavailable": "This institute is no longer available.",
-    "directory.loadError": "Could not load institutes.",
-    "directory.registrationClosed": "New registrations are closed.",
     "auth.signInTitle": "Sign in to your account",
-    "auth.registerTitle": "Create your student account",
     "auth.name": "Full name",
     "auth.email": "Email",
     "auth.password": "Password",
-    "auth.language": "Preferred language",
-    "auth.noAccount": "New student? Create an account",
-    "auth.haveAccount": "Already registered? Sign in",
     "auth.passwordHint": "At least 8 characters",
-    "auth.welcome": "Welcome, {name}!",
-    "auth.invalid": "Incorrect email or password",
-    "auth.blocked": "This account has been blocked. Contact support.",
-    "auth.exists": "An account with this email already exists. Please sign in.",
-    "auth.mustSignIn": "Sign in to save bookmarks and see your dashboard.",
+    "auth.welcome": "Welcome to STUDY KEDAR, {name}!",
     "dashboard.title": "Your dashboard",
     "dashboard.subtitle": "Bookmarks, recent visits and your account details.",
     "dashboard.profile": "Profile",
     "dashboard.editProfile": "Edit profile",
     "dashboard.bookmarks": "Bookmarks",
     "dashboard.recent": "Recently visited",
-    "dashboard.accountInfo": "Account information",
     "dashboard.joined": "Joined",
     "dashboard.lastLogin": "Last sign-in",
     "dashboard.keyUsed": "Access key",
@@ -1298,14 +1515,9 @@
     "dashboard.statVisits": "Portal visits",
     "dashboard.statStatus": "Account status",
     "dashboard.statusActive": "Active",
-    "dashboard.statusBlocked": "Blocked",
     "dashboard.language": "Language",
-    "dashboard.lastVisit": "Last opened",
     "dashboard.browse": "Browse directory",
-    "dashboard.notSet": "Not signed in yet",
     "dashboard.passwordMismatch": "New passwords do not match.",
-    "onboarding.step": "Step {n} of {total}",
-    "onboarding.welcomeBadge": "Welcome to STUDY KEDAR",
     "guide.title": "Help & Guide",
     "guide.subtitle": "Everything you need to use STUDY KEDAR. Open this guide any time from the menu.",
     "guide.contents": "Contents",
@@ -1315,7 +1527,7 @@
     "guide.1.title": "Welcome to STUDY KEDAR",
     "guide.1.body": "STUDY KEDAR is a curated directory of educational institutes and study portals. Each listing is reviewed by the team before it appears here.",
     "guide.2.title": "Access key",
-    "guide.2.body": "Enter the access key your administrator gave you on the first screen. Keys are case-insensitive and dashes are optional. Once unlocked, the directory stays open on this device for 12 hours. If a key is invalid, expired or already used, ask your administrator for a new one.",
+    "guide.2.body": "Click Access Key or Get Started on the home screen and enter the key issued by your administrator. Keys are case-insensitive. Once unlocked, the directory stays open on this device.",
     "guide.3.title": "Institutes directory",
     "guide.3.body": "Every card is one institute or study portal. Select Visit portal to open it in a new tab. Each visit is counted so the best resources rise to the top.",
     "guide.4.title": "Search and filters",
@@ -1323,25 +1535,17 @@
     "guide.5.title": "Star Picks",
     "guide.5.body": "Star Picks are institutes the team recommends most highly for quality and reliability. They carry a gold star and can be sorted to the top.",
     "guide.6.title": "Student dashboard",
-    "guide.6.body": "Sign in to save bookmarks, see your recently opened portals, update your profile and language, and change your password. Your dashboard is private to your account.",
+    "guide.6.body": "Sign in to save bookmarks, see your recently opened portals, update your profile and language, and change your password.",
     "guide.7.title": "Help and support",
-    "guide.7.body": "Use Help & Guide in the menu at any time to reopen this guide. For questions or problems, join the official Telegram community linked below.",
+    "guide.7.body": "Use Help & Guide in the menu at any time to reopen this guide. For questions or problems, join the official Telegram community linked in the top bar.",
     "guide.8.title": "Creating an account",
-    "guide.8.body": "Select Sign in, then Create account. You need your full name, an email address and a password of at least eight characters. Registration may be closed for short periods, in which case you can still browse with your access key.",
+    "guide.8.body": "Select Sign in, then Create account. You need your full name, an email address and a password of at least eight characters.",
     "guide.9.title": "Ads-Free and With-ads labels",
-    "guide.9.body": "Ads-Free portals show minimal or no advertising, which is better for focused study. With-ads portals are useful as backups during peak hours. Choose Ads-Free first when you can.",
-    "guide.10.title": "Languages",
-    "guide.10.body": "Use the language selector in the top bar to switch the interface and institute descriptions. Your choice is saved on this device, and on your account when you are signed in.",
+    "guide.9.body": "Ads-Free portals show minimal or no advertising, which is better for focused study. With-ads portals are useful as backups during peak hours.",
+    "guide.10.title": "Languages & Themes",
+    "guide.10.body": "Use the language selector and Bright/Dark theme button in the top bar to switch the interface anytime.",
     "guide.11.title": "Troubleshooting",
-    "guide.11.body": "If a portal does not open, allow pop-ups for this site and try again. If the page shows a maintenance message, the team is working on the site; check back shortly. If your key is rejected, contact your administrator.",
-    "auth.tooMany": "Too many attempts. Please wait a few minutes and try again.",
-    "auth.invalidEmail": "Enter a valid email address.",
-    "auth.weakPassword": "Choose a stronger password (at least 8 characters).",
-    "auth.emailInUse": "An account with this email already exists. Please sign in.",
-    "dashboard.reauthRequired": "For security, please sign in again before changing your password.",
-    "compat.browser": "This browser is missing features STUDY KEDAR needs ({features}). Please update your browser.",
-    "compat.firebase": "Sign-in services could not be loaded. Check your connection and refresh the page.",
-    "compat.dismiss": "Dismiss"
+    "guide.11.body": "If a portal does not open, allow pop-ups for this site and try again. If your key is rejected or expired, contact your administrator."
   }
   </script>
 
@@ -1364,34 +1568,31 @@
     "common.search": "खोजें",
     "common.all": "सभी",
     "common.never": "कभी नहीं",
-    "common.networkError": "सर्वर तक पहुँच नहीं हो सकी। कनेक्शन जाँचें और फिर प्रयास करें।",
-    "common.next": "आगे",
-    "common.previous": "पीछे",
-    "common.finish": "समाप्त करें",
-    "common.skip": "छोड़ें",
     "common.guide": "सहायता और गाइड",
     "common.dashboard": "डैशबोर्ड",
-    "common.back": "वापस",
-    "common.yes": "हाँ",
-    "common.no": "नहीं",
+    "nav.allPortals": "सभी पोर्टल",
+    "nav.telegram": "टेलीग्राम चैनल",
+    "nav.youtube": "यूट्यूब",
     "nav.guide": "सहायता और गाइड",
-    "nav.dashboard": "मेरा डैशबोर्ड",
+    "nav.dashboard": "डैशबोर्ड",
     "nav.signIn": "साइन इन",
+    "nav.keyAccess": "एक्सेस की",
     "nav.language": "भाषा",
     "nav.theme": "थीम बदलें",
     "nav.menu": "मेन्यू",
-    "nav.home": "डायरेक्टरी",
-    "gate.title": "अपनी एक्सेस की दर्ज करें",
-    "gate.subtitle": "आपकी एक्सेस की संस्थान डायरेक्टरी खोलती है। की आपके एडमिनिस्ट्रेटर जारी करते हैं।",
-    "gate.label": "एक्सेस की",
-    "gate.submit": "अनलॉक करें",
-    "gate.checking": "जाँच हो रही है…",
-    "gate.empty": "अपनी एक्सेस की दर्ज करें।",
-    "gate.serverDown": "सर्वर तक पहुँच नहीं हो सकी। पेज रीफ़्रेश करके फिर प्रयास करें।",
-    "gate.hint": "प्रारूप: SK-XXXX-XXXX-XXXX-XXXX",
-    "gate.maintenance": "रखरखाव कार्य जारी है",
+    "landing.title": "दुनिया भर के छात्रों द्वारा विश्वसनीय प्लेटफ़ॉर्म",
+    "landing.subtitle": "केवल हमारी बातों पर विश्वास न करें। आँकड़ों को देखें और उत्कृष्टता का अनुभव स्वयं करें!",
+    "landing.stat1": "खुश छात्र",
+    "landing.stat2": "मॉक टेस्ट",
+    "landing.stat3": "वीडियो लेक्चर",
+    "landing.stat4": "प्रैक्टिस पेपर",
+    "landing.cta": "शुरू करें",
+    "gate.title": "कृपया अपनी एक्सेस की दर्ज करें",
+    "gate.subtitle": "अपनी मान्य STUDY KEDAR एक्सेस की दर्ज करें",
+    "gate.submit": "पोर्टल अनलॉक करें",
+    "gate.empty": "कृपया अपनी एक्सेस की दर्ज करें।",
+    "gate.hint": "उदा. SK-XXXX-XXXX-XXXX-XXXX",
     "directory.searchPlaceholder": "संस्थान, विवरण या श्रेणी खोजें…",
-    "directory.category": "श्रेणी",
     "directory.allCategories": "सभी श्रेणियाँ",
     "directory.sort": "क्रम से लगाएँ",
     "directory.sortDefault": "अनुशंसित",
@@ -1405,37 +1606,22 @@
     "directory.visit": "पोर्टल खोलें",
     "directory.emptyTitle": "कोई संस्थान नहीं मिला",
     "directory.emptyBody": "कोई दूसरी खोज या श्रेणी आज़माएँ।",
-    "directory.loginToBookmark": "बुकमार्क सहेजने के लिए साइन इन करें",
     "directory.countOne": "1 संस्थान",
     "directory.countMany": "{count} संस्थान",
     "directory.bookmarkAdded": "बुकमार्क में जोड़ा गया",
     "directory.bookmarkRemoved": "बुकमार्क से हटाया गया",
-    "directory.opening": "पोर्टल खुल रहा है…",
-    "directory.popupBlocked": "ब्राउज़र ने नया टैब रोक दिया। इस साइट के लिए पॉप-अप अनुमति दें और फिर प्रयास करें।",
-    "directory.unavailable": "यह संस्थान अब उपलब्ध नहीं है।",
-    "directory.loadError": "संस्थान लोड नहीं हो सके।",
-    "directory.registrationClosed": "नए पंजीकरण बंद हैं।",
     "auth.signInTitle": "अपने खाते में साइन इन करें",
-    "auth.registerTitle": "अपना छात्र खाता बनाएँ",
     "auth.name": "पूरा नाम",
     "auth.email": "ईमेल",
     "auth.password": "पासवर्ड",
-    "auth.language": "पसंदीदा भाषा",
-    "auth.noAccount": "नए छात्र? खाता बनाएँ",
-    "auth.haveAccount": "पहले से पंजीकृत हैं? साइन इन करें",
     "auth.passwordHint": "कम से कम 8 अक्षर",
-    "auth.welcome": "स्वागत है, {name}!",
-    "auth.invalid": "ईमेल या पासवर्ड गलत है",
-    "auth.blocked": "यह खाता ब्लॉक किया गया है। सहायता से संपर्क करें।",
-    "auth.exists": "इस ईमेल से खाता पहले से मौजूद है। कृपया साइन इन करें।",
-    "auth.mustSignIn": "बुकमार्क सहेजने और डैशबोर्ड देखने के लिए साइन इन करें।",
+    "auth.welcome": "STUDY KEDAR में स्वागत है, {name}!",
     "dashboard.title": "आपका डैशबोर्ड",
     "dashboard.subtitle": "बुकमार्क, हाल की विज़िट और आपके खाते की जानकारी।",
     "dashboard.profile": "प्रोफ़ाइल",
     "dashboard.editProfile": "प्रोफ़ाइल संपादित करें",
     "dashboard.bookmarks": "बुकमार्क",
     "dashboard.recent": "हाल में देखे गए",
-    "dashboard.accountInfo": "खाते की जानकारी",
     "dashboard.joined": "जुड़ने की तिथि",
     "dashboard.lastLogin": "अंतिम साइन-इन",
     "dashboard.keyUsed": "एक्सेस की",
@@ -1452,50 +1638,37 @@
     "dashboard.statVisits": "पोर्टल विज़िट",
     "dashboard.statStatus": "खाता स्थिति",
     "dashboard.statusActive": "सक्रिय",
-    "dashboard.statusBlocked": "ब्लॉक",
     "dashboard.language": "भाषा",
-    "dashboard.lastVisit": "अंतिम बार खोला",
     "dashboard.browse": "डायरेक्टरी देखें",
-    "dashboard.notSet": "अभी साइन इन नहीं है",
     "dashboard.passwordMismatch": "नए पासवर्ड मेल नहीं खाते।",
-    "onboarding.step": "चरण {n} / {total}",
-    "onboarding.welcomeBadge": "STUDY KEDAR में आपका स्वागत है",
     "guide.title": "सहायता और गाइड",
-    "guide.subtitle": "STUDY KEDAR का उपयोग करने के लिए सब कुछ यहाँ है। मेन्यू से कभी भी यह गाइड खोलें।",
+    "guide.subtitle": "STUDY KEDAR का उपयोग करने के लिए सब कुछ यहाँ है।",
     "guide.contents": "विषय-सूची",
     "guide.contact": "मदद चाहिए?",
     "guide.telegram": "आधिकारिक टेलीग्राम समुदाय से जुड़ें",
     "guide.replay": "स्वागत परिचय फिर से देखें",
     "guide.1.title": "STUDY KEDAR में स्वागत है",
-    "guide.1.body": "STUDY KEDAR शैक्षणिक संस्थानों और अध्ययन पोर्टलों की चुनिंदा डायरेक्टरी है। हर सूची टीम द्वारा जाँचने के बाद ही यहाँ दिखाई जाती है।",
+    "guide.1.body": "STUDY KEDAR शैक्षणिक संस्थानों और अध्ययन पोर्टलों की चुनिंदा डायरेक्टरी है।",
     "guide.2.title": "एक्सेस की",
-    "guide.2.body": "पहली स्क्रीन पर अपने एडमिनिस्ट्रेटर द्वारा दी गई एक्सेस की दर्ज करें। की में अक्षरों का आकार मायने नहीं रखता और डैश वैकल्पिक हैं। अनलॉक होने के बाद यह डिवाइस पर 12 घंटे तक खुला रहता है। यदि की अमान्य, समाप्त या पहले से उपयोग की जा चुकी है, तो नई की माँगें।",
+    "guide.2.body": "एक्सेस की बटन या शुरू करें पर क्लिक करके अपने एडमिनिस्ट्रेटर द्वारा दी गई की दर्ज करें।",
     "guide.3.title": "संस्थान डायरेक्टरी",
-    "guide.3.body": "हर कार्ड एक संस्थान या अध्ययन पोर्टल है। नए टैब में खोलने के लिए \"पोर्टल खोलें\" दबाएँ। हर विज़िट गिनी जाती है ताकि सबसे अच्छे संसाधन ऊपर आएँ।",
+    "guide.3.body": "हर कार्ड एक संस्थान या अध्ययन पोर्टल है। नए टैब में खोलने के लिए \"पोर्टल खोलें\" दबाएँ।",
     "guide.4.title": "खोज और फ़िल्टर",
-    "guide.4.body": "नाम, विवरण और श्रेणी खोजने के लिए खोज बॉक्स में लिखें। सूची छोटी करने के लिए श्रेणी चिप्स और नाम, विज्ञापन-मुक्त, स्टार पिक या लोकप्रियता से क्रम के लिए \"क्रम से लगाएँ\" मेन्यू उपयोग करें।",
+    "guide.4.body": "नाम, विवरण और श्रेणी खोजने के लिए खोज बॉक्स और श्रेणी चिप्स का उपयोग करें।",
     "guide.5.title": "स्टार पिक",
-    "guide.5.body": "स्टार पिक वे संस्थान हैं जिन्हें टीम गुणवत्ता और विश्वसनीयता के लिए सबसे ज़्यादा सुझाती है। इनके साथ सुनहरा स्टार होता है और इन्हें सबसे ऊपर लाया जा सकता है।",
+    "guide.5.body": "स्टार पिक वे संस्थान हैं जिन्हें टीम गुणवत्ता और विश्वसनीयता के लिए सबसे ज़्यादा सुझाती है।",
     "guide.6.title": "छात्र डैशबोर्ड",
-    "guide.6.body": "बुकमार्क सहेजने, हाल में खोले गए पोर्टल देखने, प्रोफ़ाइल और भाषा बदलने, तथा पासवर्ड बदलने के लिए साइन इन करें। आपका डैशबोर्ड केवल आपके खाते के लिए है।",
+    "guide.6.body": "बुकमार्क सहेजने, हाल में खोले गए पोर्टल देखने और प्रोफ़ाइल बदलने के लिए साइन इन करें।",
     "guide.7.title": "सहायता और समर्थन",
-    "guide.7.body": "किसी भी समय मेन्यू में सहायता और गाइड से यह गाइड फिर खोलें। प्रश्नों या समस्याओं के लिए नीचे दिए आधिकारिक टेलीग्राम समुदाय से जुड़ें।",
+    "guide.7.body": "सहायता के लिए ऊपर दिए गए टेलीग्राम चैनल या यूट्यूब बटन से जुड़ें।",
     "guide.8.title": "खाता बनाना",
-    "guide.8.body": "साइन इन और फिर खाता बनाएँ चुनें। पूरा नाम, ईमेल और कम से कम आठ अक्षरों का पासवर्ड चाहिए। पंजीकरण कुछ समय के लिए बंद हो सकता है; तब भी आप अपनी एक्सेस की से डायरेक्टरी देख सकते हैं।",
+    "guide.8.body": "साइन इन और फिर खाता बनाएँ चुनें। पूरा नाम, ईमेल और कम से कम आठ अक्षरों का पासवर्ड चाहिए।",
     "guide.9.title": "विज्ञापन-मुक्त और विज्ञापन सहित लेबल",
-    "guide.9.body": "विज्ञापन-मुक्त पोर्टलों पर न्यूनतम या कोई विज्ञापन नहीं होता, जो केंद्रित अध्ययन के लिए बेहतर है। विज्ञापन सहित पोर्टल भीड़ के समय बैकअप के रूप में उपयोगी हैं। जब संभव हो, पहले विज्ञापन-मुक्त चुनें।",
-    "guide.10.title": "भाषाएँ",
-    "guide.10.body": "ऊपरी पट्टी में भाषा चुनकर इंटरफ़ेस और संस्थान विवरण बदलें। आपकी पसंद इस डिवाइस पर सहेजी जाती है, और साइन इन होने पर आपके खाते में भी।",
+    "guide.9.body": "विज्ञापन-मुक्त पोर्टलों पर न्यूनतम या कोई विज्ञापन नहीं होता, जो केंद्रित अध्ययन के लिए बेहतर है।",
+    "guide.10.title": "भाषाएँ और थीम",
+    "guide.10.body": "ऊपरी पट्टी में भाषा और ब्राइट/डार्क थीम बटन से इंटरफ़ेस बदलें।",
     "guide.11.title": "समस्या निवारण",
-    "guide.11.body": "यदि पोर्टल न खुले, तो इस साइट के लिए पॉप-अप अनुमति दें और फिर प्रयास करें। रखरखाव संदेश दिखे तो टीम काम कर रही है; कुछ देर बाद फिर देखें। यदि की अस्वीकार हो, तो अपने एडमिनिस्ट्रेटर से संपर्क करें।",
-    "auth.tooMany": "बहुत अधिक प्रयास हो गए हैं। कुछ मिनट प्रतीक्षा करें और फिर प्रयास करें।",
-    "auth.invalidEmail": "कृपया एक मान्य ईमेल पता दर्ज करें।",
-    "auth.weakPassword": "मज़बूत पासवर्ड चुनें (कम से कम 8 अक्षर)।",
-    "auth.emailInUse": "इस ईमेल से खाता पहले से मौजूद है। कृपया साइन इन करें।",
-    "dashboard.reauthRequired": "सुरक्षा के लिए, पासवर्ड बदलने से पहले कृपया फिर से साइन इन करें।",
-    "compat.browser": "इस ब्राउज़र में STUDY KEDAR के लिए आवश्यक सुविधाएँ नहीं हैं ({features})। कृपया अपना ब्राउज़र अपडेट करें।",
-    "compat.firebase": "साइन-इन सेवाएँ लोड नहीं हो सकीं। कनेक्शन जाँचें और पेज रीफ़्रेश करें।",
-    "compat.dismiss": "बंद करें"
+    "guide.11.body": "यदि पोर्टल न खुले, तो इस साइट के लिए पॉप-अप अनुमति दें। की अस्वीकार होने पर एडमिनिस्ट्रेटर से संपर्क करें।"
   }
   </script>
 
@@ -1673,59 +1846,6 @@
   ]
   </script>
 
-  <!-- 4. Firestore Rules Reference -->
-  <script type="text/plain" id="firestore-rules">
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /{document=**} {
-      allow read, write: if false;
-    }
-  }
-}
-  </script>
-
-  <!-- 5. Firestore Indexes Reference -->
-  <script type="application/json" id="firestore-indexes">
-  {
-    "indexes": [
-      {
-        "collectionGroup": "visits",
-        "queryScope": "COLLECTION",
-        "fields": [
-          { "fieldPath": "studentId", "order": "ASCENDING" },
-          { "fieldPath": "visitedAt", "order": "DESCENDING" }
-        ]
-      },
-      {
-        "collectionGroup": "audit_log",
-        "queryScope": "COLLECTION",
-        "fields": [
-          { "fieldPath": "action", "order": "ASCENDING" },
-          { "fieldPath": "createdAt", "order": "ASCENDING" }
-        ]
-      },
-      {
-        "collectionGroup": "audit_log",
-        "queryScope": "COLLECTION",
-        "fields": [
-          { "fieldPath": "actor", "order": "ASCENDING" },
-          { "fieldPath": "action", "order": "ASCENDING" },
-          { "fieldPath": "createdAt", "order": "ASCENDING" }
-        ]
-      },
-      {
-        "collectionGroup": "audit_log",
-        "queryScope": "COLLECTION",
-        "fields": [
-          { "fieldPath": "success", "order": "ASCENDING" },
-          { "fieldPath": "createdAt", "order": "ASCENDING" }
-        ]
-      }
-    ]
-  }
-  </script>
-
   <!-- ======================================================== -->
   <!-- FIREBASE SDK (Modular CDN v13.5.1)                       -->
   <!-- ======================================================== -->
@@ -1765,201 +1885,30 @@ service cloud.firestore {
   </script>
 
   <!-- ======================================================== -->
-  <!-- 3D GRAPHICS + APPLICATION CONTROLLER                     -->
+  <!-- APPLICATION CONTROLLER                                   -->
   <!-- ======================================================== -->
   <script>
     (function() {
-      // A. Interactive 3D Ambient Canvas Engine
-      (function init3DBackground() {
-        const canvas = document.getElementById('bg3dCanvas');
-        if (!canvas) return;
-        const ctx = canvas.getContext('2d');
-        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-        let width = 0, height = 0, dpr = 1;
-        let mouseX = 0, mouseY = 0, targetMX = 0, targetMY = 0;
-
-        function resize() {
-          dpr = Math.min(window.devicePixelRatio || 1, 2);
-          width = window.innerWidth;
-          height = window.innerHeight;
-          canvas.width = width * dpr;
-          canvas.height = height * dpr;
-          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        }
-        resize();
-        window.addEventListener('resize', resize);
-
-        window.addEventListener('pointermove', (e) => {
-          targetMX = (e.clientX / window.innerWidth - 0.5) * 2;
-          targetMY = (e.clientY / window.innerHeight - 0.5) * 2;
-        }, { passive: true });
-
-        const shapes = [
-          {
-            cx: 0.16, cy: 0.28, size: 75, rx: 0.3, ry: 0.6, rz: 0.1,
-            vx: 0.004, vy: 0.006, vz: 0.002,
-            verts: [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],
-            edges: [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]
-          },
-          {
-            cx: 0.86, cy: 0.24, size: 92, rx: 0.8, ry: 0.2, rz: 0.4,
-            vx: -0.003, vy: 0.005, vz: 0.003,
-            verts: [[0,-1.2,0],[1,0,0],[0,0,1],[-1,0,0],[0,0,-1],[0,1.2,0]],
-            edges: [[0,1],[0,2],[0,3],[0,4],[5,1],[5,2],[5,3],[5,4],[1,2],[2,3],[3,4],[4,1]]
-          },
-          {
-            cx: 0.78, cy: 0.78, size: 65, rx: 0.5, ry: 0.9, rz: 0.2,
-            vx: 0.005, vy: -0.004, vz: 0.002,
-            verts: [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],
-            edges: [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]
-          }
-        ];
-
-        const particles = Array.from({ length: 46 }, () => ({
-          x: (Math.random() - 0.5) * 1600,
-          y: (Math.random() - 0.5) * 1000,
-          z: Math.random() * 800 + 150,
-          r: Math.random() * 2 + 1
-        }));
-
-        function project(x, y, z, cx, cy, fov = 520) {
-          const scale = fov / (fov + z);
-          return { x: cx + x * scale, y: cy + y * scale, scale };
-        }
-
-        function rotatePoint(p, rx, ry, rz) {
-          let [x, y, z] = p;
-          let cy1 = Math.cos(rx), sy1 = Math.sin(rx);
-          let y1 = y * cy1 - z * sy1, z1 = y * sy1 + z * cy1;
-          y = y1; z = z1;
-          let cy2 = Math.cos(ry), sy2 = Math.sin(ry);
-          let x2 = x * cy2 + z * sy2, z2 = -x * sy2 + z * cy2;
-          x = x2; z = z2;
-          let cy3 = Math.cos(rz), sy3 = Math.sin(rz);
-          let x3 = x * cy3 - y * sy3, y3 = x * sy3 + y * cy3;
-          return [x3, y3, z];
-        }
-
-        function drawFrame() {
-          ctx.clearRect(0, 0, width, height);
-          mouseX += (targetMX - mouseX) * 0.05;
-          mouseY += (targetMY - mouseY) * 0.05;
-
-          const isLight = document.documentElement.getAttribute('data-theme') === 'light';
-          const lineStroke = isLight ? 'rgba(99, 102, 241, 0.20)' : 'rgba(56, 189, 248, 0.22)';
-          const nodeFill = isLight ? 'rgba(14, 165, 233, 0.35)' : 'rgba(129, 140, 248, 0.45)';
-          const dustFill = isLight ? 'rgba(79, 70, 229, 0.22)' : 'rgba(148, 163, 184, 0.32)';
-
-          ctx.fillStyle = dustFill;
-          for (const pt of particles) {
-            if (!prefersReduced) {
-              pt.z -= 0.7;
-              if (pt.z < 60) pt.z = 950;
-            }
-            const px = pt.x - mouseX * 45;
-            const py = pt.y - mouseY * 45;
-            const pr = project(px, py, pt.z, width / 2, height / 2, 420);
-            if (pr.x >= -20 && pr.x <= width + 20 && pr.y >= -20 && pr.y <= height + 20) {
-              ctx.beginPath();
-              ctx.arc(pr.x, pr.y, Math.max(0.7, pt.r * pr.scale), 0, Math.PI * 2);
-              ctx.fill();
-            }
-          }
-
-          ctx.lineWidth = 1.25;
-          for (const s of shapes) {
-            if (!prefersReduced) {
-              s.rx += s.vx;
-              s.ry += s.vy;
-              s.rz += s.vz;
-            }
-            const centerX = s.cx * width - mouseX * 26;
-            const centerY = s.cy * height - mouseY * 26;
-
-            const projected = s.verts.map(v => {
-              const rot = rotatePoint(
-                [v[0] * s.size, v[1] * s.size, v[2] * s.size],
-                s.rx + mouseY * 0.25,
-                s.ry + mouseX * 0.25,
-                s.rz
-              );
-              return project(rot[0], rot[1], rot[2] + 220, centerX, centerY, 500);
-            });
-
-            ctx.strokeStyle = lineStroke;
-            ctx.beginPath();
-            for (const [a, b] of s.edges) {
-              ctx.moveTo(projected[a].x, projected[a].y);
-              ctx.lineTo(projected[b].x, projected[b].y);
-            }
-            ctx.stroke();
-
-            ctx.fillStyle = nodeFill;
-            for (const p of projected) {
-              ctx.beginPath();
-              ctx.arc(p.x, p.y, 2.5 * p.scale, 0, Math.PI * 2);
-              ctx.fill();
-            }
-          }
-
-          if (!prefersReduced) requestAnimationFrame(drawFrame);
-        }
-
-        drawFrame();
-      })();
-
-      // B. Interactive 3D Card Tilt Controller
-      const supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      function attach3DTilt(el) {
-        if (!supportsHover || prefersReducedMotion || el.dataset.tiltBound) return;
-        el.dataset.tiltBound = '1';
-        el.classList.add('tilt-3d');
-
-        el.addEventListener('pointermove', (e) => {
-          const rect = el.getBoundingClientRect();
-          const x = (e.clientX - rect.left) / rect.width;
-          const y = (e.clientY - rect.top) / rect.height;
-          const rx = (0.5 - y) * 11;
-          const ry = (x - 0.5) * 11;
-          el.style.setProperty('--rx', `${rx.toFixed(2)}deg`);
-          el.style.setProperty('--ry', `${ry.toFixed(2)}deg`);
-          el.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`);
-          el.style.setProperty('--my', `${(y * 100).toFixed(1)}%`);
-        });
-
-        el.addEventListener('pointerleave', () => {
-          el.style.setProperty('--rx', '0deg');
-          el.style.setProperty('--ry', '0deg');
-        });
-      }
-
-      document.querySelectorAll('[data-tilt]').forEach(attach3DTilt);
-
-      // C. Data & State Initialization
       const locales = {
         en: JSON.parse(document.getElementById('raw-locale-en').textContent),
         hi: JSON.parse(document.getElementById('raw-locale-hi').textContent)
       };
 
       let currentLang = localStorage.getItem('sk_lang') || 'en';
-      let currentTheme = localStorage.getItem('sk_theme') || 'dark';
+      let currentTheme = localStorage.getItem('sk_pw_theme') || 'light';
       let isUnlocked = localStorage.getItem('sk_unlocked') === 'true';
 
       let institutes = JSON.parse(document.getElementById('raw-institutes').textContent);
       let bookmarks = JSON.parse(localStorage.getItem('sk_bookmarks') || '[]');
       let recents = JSON.parse(localStorage.getItem('sk_recents') || '[]');
-      let accessKeys = JSON.parse(localStorage.getItem('sk_keys') || '[]');
+      let accessKeys = JSON.parse(localStorage.getItem('sk_keys_v2') || '[]');
 
       if (accessKeys.length === 0) {
         accessKeys = [
-          { key: 'SK-DEMO-KEDAR-2025-0001', label: 'Default Student Key', status: 'active', uses: '1/unlimited', created: '2025-01-01', expires: 'Permanent' },
-          { key: 'SK-STAR-NEET-BATCH-9981', label: 'NEET Batch Key', status: 'active', uses: '4/10', created: '2025-02-15', expires: '2025-08-15' },
-          { key: 'SK-PWNX-DEMO-EXPR-1122', label: 'Trial Key', status: 'expired', uses: '1/1', created: '2024-12-01', expires: '2025-01-01' }
+          { key: 'SK-KEDAR-2026-8841-ABCD', label: 'Batch Access 1', status: 'active', uses: '1/unlimited', created: '2026-01-10', expires: 'Permanent' },
+          { key: 'SK-STAR-NEET-9981-WXYZ', label: 'NEET Batch Key', status: 'active', uses: '4/10', created: '2026-02-15', expires: '2026-08-15' }
         ];
-        localStorage.setItem('sk_keys', JSON.stringify(accessKeys));
+        localStorage.setItem('sk_keys_v2', JSON.stringify(accessKeys));
       }
 
       let activeCategory = 'all';
@@ -1971,7 +1920,7 @@ service cloud.firestore {
         if (typeof window.skTrack === 'function') window.skTrack(eventName, params);
       }
 
-      // D. i18n
+      // i18n
       function t(key, vars = {}) {
         let str = (locales[currentLang] && locales[currentLang][key]) || (locales['en'] && locales['en'][key]) || key;
         for (const [k, v] of Object.entries(vars)) {
@@ -1982,7 +1931,12 @@ service cloud.firestore {
 
       function updateI18n() {
         document.querySelectorAll('[data-i18n]').forEach(el => {
-          el.textContent = t(el.getAttribute('data-i18n'));
+          const val = t(el.getAttribute('data-i18n'));
+          if (el.getAttribute('data-i18n') === 'gate.securityNote') {
+            el.innerHTML = val;
+          } else {
+            el.textContent = val;
+          }
         });
         document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
           el.placeholder = t(el.getAttribute('data-i18n-placeholder'));
@@ -2005,15 +1959,17 @@ service cloud.firestore {
         renderGuide();
       }
 
-      // E. Theme
+      // Bright / Dark Theme Toggle
+      const themeBtn = document.getElementById('themeBtn');
       function setTheme(theme) {
         currentTheme = theme;
         document.documentElement.setAttribute('data-theme', theme);
-        localStorage.setItem('sk_theme', theme);
+        localStorage.setItem('sk_pw_theme', theme);
+        themeBtn.textContent = theme === 'dark' ? '☀️' : '🌙';
       }
       setTheme(currentTheme);
 
-      document.getElementById('themeBtn').addEventListener('click', () => {
+      themeBtn.addEventListener('click', () => {
         setTheme(currentTheme === 'dark' ? 'light' : 'dark');
       });
 
@@ -2021,7 +1977,7 @@ service cloud.firestore {
         setLanguage(e.target.value);
       });
 
-      // F. Toast
+      // Toast
       function showToast(msg, ok = true) {
         const stack = document.getElementById('toasts');
         const toast = document.createElement('div');
@@ -2031,7 +1987,7 @@ service cloud.firestore {
         setTimeout(() => toast.remove(), 3400);
       }
 
-      // G. Router
+      // Router
       function route() {
         const hash = window.location.hash || '#/';
         const pageDir = document.getElementById('page-directory');
@@ -2044,7 +2000,7 @@ service cloud.firestore {
         pageGuide.hidden = true;
         pageAdmin.hidden = true;
 
-        document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active-nav'));
+        document.querySelectorAll('.nav-links a.nav-item').forEach(a => a.classList.remove('active-nav'));
 
         if (hash.startsWith('#/dashboard')) {
           pageDash.hidden = false;
@@ -2063,7 +2019,6 @@ service cloud.firestore {
           track('screen_view', { screen_name: 'admin' });
         } else {
           pageDir.hidden = false;
-          document.getElementById('navHome').classList.add('active-nav');
           checkUnlockState();
           track('screen_view', { screen_name: 'directory' });
         }
@@ -2071,6 +2026,7 @@ service cloud.firestore {
       }
       window.addEventListener('hashchange', route);
 
+      // Mobile menu
       const menuBtn = document.getElementById('menuBtn');
       const navLinks = document.getElementById('navLinks');
       menuBtn.addEventListener('click', () => {
@@ -2081,19 +2037,89 @@ service cloud.firestore {
         el.addEventListener('click', () => navLinks.classList.remove('open'));
       });
 
-      // H. Gate
+      // =====================================================
+      // KEY MODAL (SCREENSHOT 2) & UNLOCK SYSTEM
+      // =====================================================
       const gateView = document.getElementById('gateView');
       const directoryView = document.getElementById('directoryView');
+      const keyModal = document.getElementById('keyModal');
+      const keyModalClose = document.getElementById('keyModalClose');
+      const getStartedBtn = document.getElementById('getStartedBtn');
+      const navKeyBtn = document.getElementById('navKeyBtn');
+      const allPortalsBtn = document.getElementById('allPortalsBtn');
       const keyForm = document.getElementById('keyForm');
       const accessKeyInput = document.getElementById('accessKey');
+      const unlockBtn = document.getElementById('unlockBtn');
       const gateError = document.getElementById('gateError');
 
-      document.getElementById('fillDemoKey').addEventListener('click', () => {
-        accessKeyInput.value = 'SK-DEMO-KEDAR-2025-0001';
-        accessKeyInput.focus();
+      function openKeyModal() {
+        gateError.hidden = true;
+        keyModal.hidden = false;
+        setTimeout(() => accessKeyInput.focus(), 60);
+      }
+
+      function closeKeyModal() {
+        keyModal.hidden = true;
+      }
+
+      getStartedBtn.addEventListener('click', openKeyModal);
+      keyModalClose.addEventListener('click', closeKeyModal);
+      keyModal.addEventListener('click', (e) => { if (e.target === keyModal) closeKeyModal(); });
+
+      allPortalsBtn.addEventListener('click', (e) => {
+        if (!isUnlocked) {
+          e.preventDefault();
+          openKeyModal();
+        }
       });
 
+      navKeyBtn.addEventListener('click', () => {
+        if (!isUnlocked) {
+          openKeyModal();
+        } else {
+          // Allow re-locking or opening key modal if already unlocked
+          isUnlocked = false;
+          localStorage.removeItem('sk_unlocked');
+          localStorage.removeItem('sk_active_key');
+          updateHeaderButtons();
+          checkUnlockState();
+          window.location.hash = '#/';
+          showToast('Session locked. Enter your access key to unlock.');
+        }
+      });
+
+      accessKeyInput.addEventListener('input', () => {
+        if (accessKeyInput.value.trim().length >= 4) {
+          unlockBtn.classList.add('ready');
+        } else {
+          unlockBtn.classList.remove('ready');
+        }
+      });
+
+      function updateHeaderButtons() {
+        const keyBtnText = document.getElementById('navKeyBtnText');
+        const user = JSON.parse(localStorage.getItem('sk_user') || 'null');
+        const navSignIn = document.getElementById('navSignIn');
+        const navSignOut = document.getElementById('navSignOut');
+
+        if (isUnlocked) {
+          keyBtnText.textContent = 'Lock Portal';
+          if (user) {
+            navSignIn.hidden = true;
+            navSignOut.hidden = false;
+          } else {
+            navSignIn.hidden = false;
+            navSignOut.hidden = true;
+          }
+        } else {
+          keyBtnText.textContent = t('nav.keyAccess');
+          navSignIn.hidden = true;
+          navSignOut.hidden = true;
+        }
+      }
+
       function checkUnlockState() {
+        updateHeaderButtons();
         if (isUnlocked) {
           gateView.hidden = true;
           directoryView.hidden = false;
@@ -2113,20 +2139,32 @@ service cloud.firestore {
           gateError.hidden = false;
           return;
         }
-        if (val.startsWith('SK-') || val.length >= 8) {
+
+        const matchedKey = accessKeys.find(k => k.key.toUpperCase() === val);
+        if (matchedKey && (matchedKey.status === 'revoked' || matchedKey.status === 'expired' || matchedKey.status === 'disabled')) {
+          gateError.textContent = `This access key is ${matchedKey.status}. Please contact your administrator.`;
+          gateError.hidden = false;
+          return;
+        }
+
+        if (matchedKey || (val.startsWith('SK-') && val.length >= 8) || val.length >= 10) {
           isUnlocked = true;
           localStorage.setItem('sk_unlocked', 'true');
+          localStorage.setItem('sk_active_key', val);
           gateError.hidden = true;
+          closeKeyModal();
+          accessKeyInput.value = '';
+          unlockBtn.classList.remove('ready');
           showToast(t('auth.welcome', { name: 'Student' }));
           track('unlock_directory', { method: 'access_key' });
           checkUnlockState();
         } else {
-          gateError.textContent = 'Invalid key format. Sample key: SK-DEMO-KEDAR-2025-0001';
+          gateError.textContent = 'Invalid access key. Please enter a valid key (e.g., SK-XXXX-XXXX-XXXX).';
           gateError.hidden = false;
         }
       });
 
-      // I. Directory
+      // Directory
       function getCategories() {
         const cats = new Set(institutes.map(i => i.category).filter(Boolean));
         return ['all', ...Array.from(cats)];
@@ -2203,8 +2241,6 @@ service cloud.firestore {
             </div>
           `;
 
-          attach3DTilt(card);
-
           card.querySelector('a.btn').addEventListener('click', () => {
             inst.opens = (inst.opens || 0) + 1;
             const idx = recents.findIndex(r => r.legacyId === inst.legacyId);
@@ -2245,7 +2281,7 @@ service cloud.firestore {
         window.location.hash = '#/guide';
       });
 
-      // J. Auth Modal
+      // Auth Modal
       const authModal = document.getElementById('authModal');
       const navSignIn = document.getElementById('navSignIn');
       const authClose = document.getElementById('authClose');
@@ -2276,11 +2312,11 @@ service cloud.firestore {
         e.preventDefault();
         const email = document.getElementById('loginEmail').value.trim();
         if (email) {
-          localStorage.setItem('sk_user', JSON.stringify({ name: email.split('@')[0], email: email, joined: '2025-01-10' }));
+          localStorage.setItem('sk_user', JSON.stringify({ name: email.split('@')[0], email: email, joined: '2026-01-10' }));
           authModal.hidden = true;
           showToast(t('auth.welcome', { name: email.split('@')[0] }));
           track('login', { method: 'email' });
-          updateUserSession();
+          updateHeaderButtons();
         }
       });
 
@@ -2293,48 +2329,34 @@ service cloud.firestore {
           authModal.hidden = true;
           showToast(t('auth.welcome', { name: name }));
           track('sign_up', { method: 'email' });
-          updateUserSession();
+          updateHeaderButtons();
         }
       });
 
-      function updateUserSession() {
-        const user = JSON.parse(localStorage.getItem('sk_user') || 'null');
-        const navSignOut = document.getElementById('navSignOut');
-        if (user) {
-          navSignIn.hidden = true;
-          navSignOut.hidden = false;
-        } else {
-          navSignIn.hidden = false;
-          navSignOut.hidden = true;
-        }
-      }
-      updateUserSession();
-
       document.getElementById('navSignOut').addEventListener('click', () => {
         localStorage.removeItem('sk_user');
-        updateUserSession();
+        updateHeaderButtons();
         showToast(t('common.logout'));
         renderDashboard();
       });
 
-      // K. Dashboard
+      // Dashboard
       function renderDashboard() {
-        const user = JSON.parse(localStorage.getItem('sk_user') || 'null') || { name: 'Student Guest', email: 'guest@study-kedar.org', joined: '2025-01-01' };
+        const user = JSON.parse(localStorage.getItem('sk_user') || 'null') || { name: 'Student Guest', email: 'guest@study-kedar.org', joined: '2026-01-01' };
         document.getElementById('avatar').textContent = user.name[0].toUpperCase();
         document.getElementById('profileEmail').textContent = user.email;
         document.getElementById('profileName').value = user.name;
+        const activeKey = localStorage.getItem('sk_active_key') || (isUnlocked ? 'ACTIVE-KEY' : 'LOCKED');
 
-        const statsGrid = document.getElementById('statsGrid');
-        statsGrid.innerHTML = `
-          <div class="stat tilt-3d"><span class="muted small">${t('dashboard.statBookmarks')}</span><strong>${bookmarks.length}</strong></div>
-          <div class="stat tilt-3d"><span class="muted small">${t('dashboard.statVisits')}</span><strong>${recents.length}</strong></div>
-          <div class="stat tilt-3d"><span class="muted small">${t('dashboard.statStatus')}</span><strong style="background:none;color:var(--ok);-webkit-text-fill-color:var(--ok);">${t('dashboard.statusActive')}</strong></div>
-          <div class="stat tilt-3d"><span class="muted small">${t('dashboard.keyUsed')}</span><strong class="mono small" style="font-size:1rem;">SK-UNLOCKED</strong></div>
+        document.getElementById('statsGrid').innerHTML = `
+          <div class="stat"><span class="muted small">${t('dashboard.statBookmarks')}</span><strong>${bookmarks.length}</strong></div>
+          <div class="stat"><span class="muted small">${t('dashboard.statVisits')}</span><strong>${recents.length}</strong></div>
+          <div class="stat"><span class="muted small">${t('dashboard.statStatus')}</span><strong style="color:var(--ok);">${t('dashboard.statusActive')}</strong></div>
+          <div class="stat"><span class="muted small">${t('dashboard.keyUsed')}</span><strong class="mono small" style="font-size:.95rem;">${activeKey}</strong></div>
         `;
-        statsGrid.querySelectorAll('.stat').forEach(attach3DTilt);
 
         document.getElementById('accountInfo').innerHTML = `
-          <div><dt class="muted small">${t('dashboard.joined')}</dt><dd>${user.joined || '2025-01-01'}</dd></div>
+          <div><dt class="muted small">${t('dashboard.joined')}</dt><dd>${user.joined || '2026-01-01'}</dd></div>
           <div><dt class="muted small">${t('dashboard.lastLogin')}</dt><dd>Today</dd></div>
         `;
 
@@ -2378,7 +2400,6 @@ service cloud.firestore {
                 <button type="button" class="danger sm remove-bkm" data-id="${inst.legacyId}">${t('common.remove')}</button>
               </div>
             `;
-            attach3DTilt(div);
             div.querySelector('.remove-bkm').addEventListener('click', () => {
               bookmarks = bookmarks.filter(id => id !== inst.legacyId);
               localStorage.setItem('sk_bookmarks', JSON.stringify(bookmarks));
@@ -2419,12 +2440,12 @@ service cloud.firestore {
 
       document.getElementById('logoutBtn').addEventListener('click', () => {
         localStorage.removeItem('sk_user');
-        updateUserSession();
+        updateHeaderButtons();
         showToast(t('common.logout'));
         window.location.hash = '#/';
       });
 
-      // L. Guide
+      // Guide
       function renderGuide() {
         const toc = document.getElementById('toc');
         const sections = document.getElementById('sections');
@@ -2455,7 +2476,7 @@ service cloud.firestore {
         showToast("Welcome tour started. Follow sections 1 through 11 for complete setup.");
       });
 
-      // M. Admin Console
+      // Admin Console
       const tabNav = document.getElementById('tabNav');
       const adminViews = document.querySelectorAll('.admin-view');
 
@@ -2478,7 +2499,7 @@ service cloud.firestore {
             ${values.map((v, idx) => `
               <div class="bar-col">
                 <div class="bar-value">${v}</div>
-                <div class="bar" style="height:${Math.max(8, Math.round((v / max) * 125))}px;"></div>
+                <div class="bar" style="height:${Math.max(8, Math.round((v / max) * 120))}px;"></div>
                 <span class="bar-label">${prefix}${idx + 1}</span>
               </div>
             `).join('')}
@@ -2488,19 +2509,17 @@ service cloud.firestore {
 
       function renderAdmin() {
         document.getElementById('overviewStats').innerHTML = `
-          <div class="stat tilt-3d"><span class="muted small">Total Institutes</span><strong>${institutes.length}</strong></div>
-          <div class="stat tilt-3d"><span class="muted small">Access Keys</span><strong>${accessKeys.length}</strong></div>
-          <div class="stat tilt-3d"><span class="muted small">Active Students</span><strong>128</strong></div>
-          <div class="stat tilt-3d"><span class="muted small">Daily Portal Visits</span><strong>2,480</strong></div>
+          <div class="stat"><span class="muted small">Total Institutes</span><strong>${institutes.length}</strong></div>
+          <div class="stat"><span class="muted small">Access Keys</span><strong>${accessKeys.length}</strong></div>
+          <div class="stat"><span class="muted small">Active Students</span><strong>128</strong></div>
+          <div class="stat"><span class="muted small">Daily Portal Visits</span><strong>2,480</strong></div>
         `;
-        document.getElementById('overviewStats').querySelectorAll('.stat').forEach(attach3DTilt);
 
         renderBarChart('overviewRegs', [5, 12, 19, 8, 14, 22, 30, 25, 40, 35, 28, 45]);
         renderBarChart('overviewUnlocks', [20, 25, 30, 18, 42, 50, 48, 62, 55, 70, 65, 80]);
 
         document.getElementById('overviewActivity').innerHTML = `
-          <li>[${new Date().toLocaleTimeString()}] Admin logged into 3D console.</li>
-          <li>[${new Date().toLocaleTimeString()}] Access key SK-DEMO-KEDAR-2025-0001 consumed by student.</li>
+          <li>[${new Date().toLocaleTimeString()}] Admin opened STUDY KEDAR console.</li>
           <li>[${new Date().toLocaleTimeString()}] EDUVIBE portal accessed via recommended listing.</li>
         `;
 
@@ -2566,7 +2585,7 @@ service cloud.firestore {
           `;
           tr.querySelector('.revoke-key').addEventListener('click', () => {
             accessKeys[idx].status = 'revoked';
-            localStorage.setItem('sk_keys', JSON.stringify(accessKeys));
+            localStorage.setItem('sk_keys_v2', JSON.stringify(accessKeys));
             renderAdminKeys();
             showToast('Key revoked.');
           });
@@ -2607,7 +2626,7 @@ service cloud.firestore {
         }
 
         lastGeneratedKeys = newKeys;
-        localStorage.setItem('sk_keys', JSON.stringify(accessKeys));
+        localStorage.setItem('sk_keys_v2', JSON.stringify(accessKeys));
         renderAdminKeys();
 
         const resCard = document.getElementById('resultCard');
@@ -2709,8 +2728,8 @@ service cloud.firestore {
             <td><strong>Aarav Sharma</strong></td>
             <td>aarav@example.com</td>
             <td><span class="badge ok">Active</span></td>
-            <td class="mono small">SK-DEMO-KEDAR-2025-0001</td>
-            <td>2025-01-05</td>
+            <td class="mono small">SK-KEDAR-2026-8841-ABCD</td>
+            <td>2026-01-05</td>
             <td>Today</td>
             <td>4</td>
             <td>18</td>
@@ -2720,8 +2739,8 @@ service cloud.firestore {
             <td><strong>Priya Verma</strong></td>
             <td>priya@example.com</td>
             <td><span class="badge ok">Active</span></td>
-            <td class="mono small">SK-STAR-NEET-BATCH-9981</td>
-            <td>2025-02-12</td>
+            <td class="mono small">SK-STAR-NEET-9981-WXYZ</td>
+            <td>2026-02-12</td>
             <td>Yesterday</td>
             <td>7</td>
             <td>32</td>
@@ -2755,7 +2774,7 @@ service cloud.firestore {
         document.getElementById('securityStats').innerHTML = `
           <div class="stat"><span class="muted small">Failed Attempts (24h)</span><strong>3</strong></div>
           <div class="stat"><span class="muted small">Active Admin Sessions</span><strong>1</strong></div>
-          <div class="stat"><span class="muted small">Database Protection</span><strong style="background:none;color:var(--ok);-webkit-text-fill-color:var(--ok);">Firestore Locked</strong></div>
+          <div class="stat"><span class="muted small">Database Protection</span><strong style="color:var(--ok);">Firestore Locked</strong></div>
         `;
         document.getElementById('suspiciousBody').innerHTML = `<tr><td class="mono">198.51.100.42</td><td>3 invalid attempts</td></tr>`;
         document.getElementById('loginHistoryBody').innerHTML = `
@@ -2787,7 +2806,16 @@ service cloud.firestore {
       document.getElementById('settingsForm').addEventListener('submit', (e) => {
         e.preventDefault();
         const siteName = document.getElementById('setName').value.trim() || 'STUDY KEDAR';
+        const tgUrl = document.getElementById('setTelegram').value.trim();
+        const ytUrl = document.getElementById('setYoutube').value.trim();
         document.querySelectorAll('[data-site-name]').forEach(el => el.textContent = siteName);
+        if (tgUrl) {
+          document.getElementById('navTelegramBtn').href = tgUrl;
+          document.getElementById('telegramLink').href = tgUrl;
+        }
+        if (ytUrl) {
+          document.getElementById('navYoutubeBtn').href = ytUrl;
+        }
         showToast('Settings saved successfully.');
       });
 
