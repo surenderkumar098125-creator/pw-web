@@ -868,7 +868,7 @@
           </a>
           <a href="#/guide" class="nav-item" id="navGuide" data-i18n="nav.guide">Help & Guide</a>
           <a href="#/dashboard" class="nav-item" id="navDashboard" data-i18n="nav.dashboard">Dashboard</a>
-          <a href="#/admin" class="nav-item" id="navAdmin">Admin</a>
+          <a href="#/admin" class="nav-item" id="navAdmin" hidden>Admin</a>
         </div>
 
         <div class="nav-right-group">
@@ -1160,7 +1160,7 @@
       </div>
     </section>
 
-    <div class="admin-shell" id="dashView">
+    <div class="admin-shell" id="dashView" hidden>
       <aside class="admin-side" aria-label="Admin navigation">
         <div class="brand"><span class="logo-circle"><span>SK</span></span><strong>Admin Console</strong></div>
         <nav id="tabNav" aria-label="Sections">
@@ -1889,6 +1889,9 @@
   <!-- ======================================================== -->
   <script>
     (function() {
+      const ADMIN_SECRET_KEY = '123321';
+      let isAdminAuthenticated = sessionStorage.getItem('sk_admin_session') === 'true';
+
       const locales = {
         en: JSON.parse(document.getElementById('raw-locale-en').textContent),
         hi: JSON.parse(document.getElementById('raw-locale-hi').textContent)
@@ -1994,13 +1997,16 @@
         const pageDash = document.getElementById('page-dashboard');
         const pageGuide = document.getElementById('page-guide');
         const pageAdmin = document.getElementById('page-admin');
+        const dashView = document.getElementById('dashView');
 
         pageDir.hidden = true;
         pageDash.hidden = true;
         pageGuide.hidden = true;
         pageAdmin.hidden = true;
+        dashView.hidden = true;
 
         document.querySelectorAll('.nav-links a.nav-item').forEach(a => a.classList.remove('active-nav'));
+        updateHeaderButtons();
 
         if (hash.startsWith('#/dashboard')) {
           pageDash.hidden = false;
@@ -2013,7 +2019,12 @@
           renderGuide();
           track('screen_view', { screen_name: 'guide' });
         } else if (hash.startsWith('#/admin')) {
+          if (!isAdminAuthenticated) {
+            window.location.hash = '#/';
+            return;
+          }
           pageAdmin.hidden = false;
+          dashView.hidden = false;
           document.getElementById('navAdmin').classList.add('active-nav');
           renderAdmin();
           track('screen_view', { screen_name: 'admin' });
@@ -2101,6 +2112,11 @@
         const user = JSON.parse(localStorage.getItem('sk_user') || 'null');
         const navSignIn = document.getElementById('navSignIn');
         const navSignOut = document.getElementById('navSignOut');
+        const navAdmin = document.getElementById('navAdmin');
+
+        if (navAdmin) {
+          navAdmin.hidden = !isAdminAuthenticated;
+        }
 
         if (isUnlocked) {
           keyBtnText.textContent = 'Lock Portal';
@@ -2133,10 +2149,26 @@
 
       keyForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        const val = accessKeyInput.value.trim().toUpperCase();
+        const rawVal = accessKeyInput.value.trim();
+        const val = rawVal.toUpperCase();
         if (!val) {
           gateError.textContent = t('gate.empty');
           gateError.hidden = false;
+          return;
+        }
+
+        // Secret Admin Key Check (Only opens Admin Console when exact key '123321' is entered)
+        if (rawVal === ADMIN_SECRET_KEY) {
+          isAdminAuthenticated = true;
+          sessionStorage.setItem('sk_admin_session', 'true');
+          gateError.hidden = true;
+          closeKeyModal();
+          accessKeyInput.value = '';
+          unlockBtn.classList.remove('ready');
+          updateHeaderButtons();
+          window.location.hash = '#/admin';
+          route();
+          showToast('Admin Console unlocked.');
           return;
         }
 
@@ -2477,6 +2509,18 @@
       });
 
       // Admin Console
+      function logoutAdmin() {
+        isAdminAuthenticated = false;
+        sessionStorage.removeItem('sk_admin_session');
+        document.getElementById('dashView').hidden = true;
+        updateHeaderButtons();
+        window.location.hash = '#/';
+        route();
+        showToast('Signed out of Admin Console.');
+      }
+      document.getElementById('adminLogoutBtn').addEventListener('click', logoutAdmin);
+      document.getElementById('logoutAllBtn').addEventListener('click', logoutAdmin);
+
       const tabNav = document.getElementById('tabNav');
       const adminViews = document.querySelectorAll('.admin-view');
 
@@ -2508,6 +2552,8 @@
       }
 
       function renderAdmin() {
+        if (!isAdminAuthenticated) return;
+
         document.getElementById('overviewStats').innerHTML = `
           <div class="stat"><span class="muted small">Total Institutes</span><strong>${institutes.length}</strong></div>
           <div class="stat"><span class="muted small">Access Keys</span><strong>${accessKeys.length}</strong></div>
